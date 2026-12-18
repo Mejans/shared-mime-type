@@ -16,14 +16,13 @@ msgstr ""
 "POT-Creation-Date: 2019-09-11 12:53+0200\n"
 "PO-Revision-Date: 2026-02-08 13:28+0000\n"
 "Last-Translator: Ubuntu Archive Auto-Sync <archive@ubuntu.com>\n"
-"Language-Team: Occitan (post 1500) "
-"(http://www.transifex.com/freedesktop/shared-mime-info/language/oc/)\n"
+"Language-Team: Occitan (post 1500) (http://www.transifex.com/freedesktop/shared-mime-info/language/oc/)\n"
+"Language: oc\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-12-18 11:52+0000\n"
 "X-Generator: Launchpad (build ad3435025ed572908e02cefacc5d2ebc2ff11132)\n"
-"Language: oc\n"
+"X-Launchpad-Export-Date: 2026-12-18 11:52+0000\n"
 
 #: freedesktop.org.xml.in:83
 msgid "Atari 2600 ROM"
@@ -47,11 +46,11 @@ msgstr "document libre electronic"
 
 #: freedesktop.org.xml.in:125
 msgid "Adobe Illustrator document"
-msgstr "Document Adobe Illustrator"
+msgstr "document Adobe Illustrator"
 
 #: freedesktop.org.xml.in:131
 msgid "Macintosh BinHex-encoded file"
-msgstr "Fichièr encodat Macintosh BinHex"
+msgstr "fichièr encodat Macintosh BinHex"
 
 #: freedesktop.org.xml.in:138
 msgid "Mathematica Notebook file"
@@ -59,7 +58,7 @@ msgstr "fichièr de quasernet de nòtas Mathematica"
 
 #: freedesktop.org.xml.in:153
 msgid "MathML document"
-msgstr "Document MathML"
+msgstr "document MathML"
 
 #: freedesktop.org.xml.in:162
 msgid "mailbox file"
@@ -67,7 +66,7 @@ msgstr "Fichièr bóstia de letras"
 
 #: freedesktop.org.xml.in:171 freedesktop.org.xml.in:180
 msgid "Metalink file"
-msgstr "Fichièr metalink"
+msgstr "fichièr metalink"
 
 #: freedesktop.org.xml.in:189
 msgid "unknown"
@@ -79,31 +78,31 @@ msgstr "fichièr parcialament telecargat"
 
 #: freedesktop.org.xml.in:199
 msgid "ODA document"
-msgstr "Document ODA"
+msgstr "document ODA"
 
 #: freedesktop.org.xml.in:206
 msgid "WWF document"
-msgstr "Document WWF"
+msgstr "document WWF"
 
 #: freedesktop.org.xml.in:213
 msgid "PDF document"
-msgstr "Document PDF"
+msgstr "document PDF"
 
 #: freedesktop.org.xml.in:227
 msgid "XSPF playlist"
-msgstr "Lista de lectura XSPF"
+msgstr "lista de lectura XSPF"
 
 #: freedesktop.org.xml.in:241
 msgid "Microsoft Windows theme pack"
-msgstr "Paquet de tèmas Microsoft Windows"
+msgstr "paquet de tèmas Microsoft Windows"
 
 #: freedesktop.org.xml.in:247
 msgid "AmazonMP3 download file"
-msgstr "Fichièr telecargat AmazonMP3"
+msgstr "fichièr telecargat AmazonMP3"
 
 #: freedesktop.org.xml.in:251
 msgid "GSM 06.10 audio"
-msgstr "Àudio GSM 06.10"
+msgstr "àudio GSM 06.10"
 
 #: freedesktop.org.xml.in:257
 msgid "iRiver playlist"
@@ -111,11 +110,11 @@ msgstr "lista de lectura iRiver"
 
 #: freedesktop.org.xml.in:264
 msgid "PGP/MIME-encrypted message header"
-msgstr "Entèsta de messatge encodat PGP/MIME"
+msgstr "entèsta de messatge encodat PGP/MIME"
 
 #: freedesktop.org.xml.in:276
 msgid "PGP keys"
-msgstr "Claus PGP"
+msgstr "claus PGP"
 
 #: freedesktop.org.xml.in:297
 msgid "detached OpenPGP signature"
@@ -143,7 +142,7 @@ msgstr "requèsta de certificacion PKCS#10"
 
 #: freedesktop.org.xml.in:345
 msgid "X.509 certificate"
-msgstr "Certificat X.509"
+msgstr "certificat X.509"
 
 #: freedesktop.org.xml.in:349
 msgid "certificate revocation list"
@@ -159,82 +158,82 @@ msgstr "document PostScript"
 
 #: freedesktop.org.xml.in:367
 msgid "Plucker document"
-msgstr "Document Plucker"
+msgstr "document Plucker"
 
 #: freedesktop.org.xml.in:374
 msgid "RAML document"
-msgstr "Document RAML"
+msgstr "document RAML"
 
 #: freedesktop.org.xml.in:384
 msgid "RELAX NG XML schema"
-msgstr "Esquèma XML RELAX NG"
+msgstr "esquèma XML RELAX NG"
 
 #: freedesktop.org.xml.in:393
 msgid "RTF document"
-msgstr "Document RTF"
+msgstr "document RTF"
 
 #: freedesktop.org.xml.in:405
 msgid "Sieve mail filter script"
-msgstr "Escript de filtratge de corrièr electronic Sieve"
+msgstr "escript de filtratge de corrièr electronic Sieve"
 
 #: freedesktop.org.xml.in:411
 msgid "SMIL document"
-msgstr "Document SMIL"
+msgstr "document SMIL"
 
 #: freedesktop.org.xml.in:429
 msgid "WPL playlist"
-msgstr "Lista de lectura WPL"
+msgstr "lista de lectura WPL"
 
 #: freedesktop.org.xml.in:439
 msgid "SQLite2 database"
-msgstr "Basa de donadas SQLite2"
+msgstr "banca de donadas SQLite2"
 
 #: freedesktop.org.xml.in:446
 msgid "SQLite3 database"
-msgstr "Basa de donadas SQLite3"
+msgstr "banca de donadas SQLite3"
 
 #: freedesktop.org.xml.in:454
 msgid "GEDCOM family history"
-msgstr "Genealogia GEDCOM"
+msgstr "genealogia GEDCOM"
 
 #: freedesktop.org.xml.in:466
 msgid "Flash video"
-msgstr "Vidèo Flash"
+msgstr "vidèo Flash"
 
 #: freedesktop.org.xml.in:477
 msgid "JavaFX video"
-msgstr "Vidèo JavaFX"
+msgstr "vidèo JavaFX"
 
 #. translators: a record is in this context a description of a board game
 #. that has been played, and that can be played back again:
 #. http://www.red-bean.com/sgf/
 #: freedesktop.org.xml.in:489
 msgid "SGF record"
-msgstr "Partida SGF"
+msgstr "partida SGF"
 
 #: freedesktop.org.xml.in:501
 msgid "XLIFF translation file"
-msgstr "Fichièr de traduccion XLIFF"
+msgstr "fichièr de traduccion XLIFF"
 
 #: freedesktop.org.xml.in:515
 msgid "YAML document"
-msgstr "Document YAML"
+msgstr "document YAML"
 
 #: freedesktop.org.xml.in:529
 msgid "Corel Draw drawing"
-msgstr "Dessenh Corel Draw"
+msgstr "dessenh Corel Draw"
 
 #: freedesktop.org.xml.in:544
 msgid "HPGL file"
-msgstr "Fichièr HPGL"
+msgstr "fichièr HPGL"
 
 #: freedesktop.org.xml.in:551
 msgid "PCL file"
-msgstr "Fichièr PCL"
+msgstr "fichièr PCL"
 
 #: freedesktop.org.xml.in:558
 msgid "Lotus 1-2-3 spreadsheet"
-msgstr "Fuèlh de calcul Lotus 1-2-3"
+msgstr "fuèlh de calcul Lotus 1-2-3"
 
 #: freedesktop.org.xml.in:575
 msgid "Lotus Word Pro document"
@@ -242,36 +241,36 @@ msgstr "document Lotus Word Pro"
 
 #: freedesktop.org.xml.in:583
 msgid "JET database"
-msgstr "Basa de donadas JET"
+msgstr "banca de donadas JET"
 
 #: freedesktop.org.xml.in:600
 msgid "Microsoft Cabinet archive"
-msgstr "Archiu Cab Microsoft"
+msgstr "archiu Cab Microsoft"
 
 #: freedesktop.org.xml.in:609 freedesktop.org.xml.in:639
 msgid "Excel spreadsheet"
-msgstr "Fuèlh de calcul Excel"
+msgstr "fuèlh de calcul Excel"
 
 #: freedesktop.org.xml.in:627
 msgid "Excel add-in"
-msgstr "Complement Excel"
+msgstr "complement Excel"
 
 #: freedesktop.org.xml.in:633
 msgid "Excel 2007 binary spreadsheet"
-msgstr "Fuèlh de calcul binari Excel 2007"
+msgstr "fuèlh de calcul binaire Excel 2007"
 
 #: freedesktop.org.xml.in:645
 msgid "Excel spreadsheet template"
-msgstr "Modèl de fuèlh de calcul Excel"
+msgstr "modèl de fuèlh de calcul Excel"
 
 #: freedesktop.org.xml.in:651 freedesktop.org.xml.in:667
 #: freedesktop.org.xml.in:679
 msgid "PowerPoint presentation"
-msgstr "Presentacion PowerPoint"
+msgstr "presentacion PowerPoint"
 
 #: freedesktop.org.xml.in:662
 msgid "PowerPoint add-in"
-msgstr "Complement PowerPoint"
+msgstr "complement PowerPoint"
 
 #: freedesktop.org.xml.in:673
 msgid "PowerPoint slide"
@@ -279,7 +278,7 @@ msgstr "Diapositiva PowerPoint"
 
 #: freedesktop.org.xml.in:685
 msgid "PowerPoint presentation template"
-msgstr "Modèl de presentacion PowerPoint"
+msgstr "modèl de presentacion PowerPoint"
 
 #: freedesktop.org.xml.in:691 freedesktop.org.xml.in:709
 msgid "Office Open XML Visio drawing"
@@ -295,39 +294,39 @@ msgstr "estampon Office Open XML Visio"
 
 #: freedesktop.org.xml.in:727 freedesktop.org.xml.in:769
 msgid "Word document"
-msgstr "Document Word"
+msgstr "document Word"
 
 #: freedesktop.org.xml.in:733
 msgid "Word document template"
-msgstr "Modèl de document Word"
+msgstr "modèl de document Word"
 
 #: freedesktop.org.xml.in:739
 msgid "XPS document"
-msgstr "Document XPS"
+msgstr "document XPS"
 
 #: freedesktop.org.xml.in:750
 msgid "Microsoft Works document"
-msgstr "Document Microsoft Works"
+msgstr "document Microsoft Works"
 
 #: freedesktop.org.xml.in:760
 msgid "Microsoft Visio document"
-msgstr "Document Microsoft Visio"
+msgstr "document Microsoft Visio"
 
 #: freedesktop.org.xml.in:789
 msgid "Word template"
-msgstr "Modèl Word"
+msgstr "modèl Word"
 
 #: freedesktop.org.xml.in:795
 msgid "GML document"
-msgstr "Document GML"
+msgstr "document GML"
 
 #: freedesktop.org.xml.in:803
 msgid "GNUnet search file"
-msgstr "Fichièr de recèrca GNUnet"
+msgstr "fichièr de recèrca GNUnet"
 
 #: freedesktop.org.xml.in:810
 msgid "TNEF message"
-msgstr "Messatge TNEF"
+msgstr "messatge TNEF"
 
 #: freedesktop.org.xml.in:822
 msgid "StarCalc spreadsheet"
@@ -399,83 +398,83 @@ msgstr "Modèl OpenOffice Writer"
 
 #: freedesktop.org.xml.in:993
 msgid "ODT document"
-msgstr "Document ODT"
+msgstr "document ODT"
 
 #: freedesktop.org.xml.in:1008
 msgid "ODT document (Flat XML)"
-msgstr "Document ODT (XML plat)"
+msgstr "document ODT (XML plat)"
 
 #: freedesktop.org.xml.in:1016
 msgid "ODT template"
-msgstr "Modèl ODT"
+msgstr "modèl ODT"
 
 #: freedesktop.org.xml.in:1031
 msgid "OTH template"
-msgstr "Modèl OTH"
+msgstr "modèl OTH"
 
 #: freedesktop.org.xml.in:1046
 msgid "ODM document"
-msgstr "Document ODM"
+msgstr "document ODM"
 
 #: freedesktop.org.xml.in:1061
 msgid "ODG drawing"
-msgstr "Dessenh ODG"
+msgstr "dessenh ODG"
 
 #: freedesktop.org.xml.in:1076
 msgid "ODG drawing (Flat XML)"
-msgstr "Dessenh ODG (XML plat)"
+msgstr "dessenh ODG (XML plat)"
 
 #: freedesktop.org.xml.in:1084
 msgid "ODG template"
-msgstr "Modèl ODG"
+msgstr "modèl ODG"
 
 #: freedesktop.org.xml.in:1099
 msgid "ODP presentation"
-msgstr "Presentacion ODP"
+msgstr "presentacion ODP"
 
 #: freedesktop.org.xml.in:1114
 msgid "ODP presentation (Flat XML)"
-msgstr "Presentacion ODP (XML plat)"
+msgstr "presentacion ODP (XML plat)"
 
 #: freedesktop.org.xml.in:1122
 msgid "ODP template"
-msgstr "Modèl ODP"
+msgstr "modèl ODP"
 
 #: freedesktop.org.xml.in:1137
 msgid "ODS spreadsheet"
-msgstr "Fuèlh de calcul ODS"
+msgstr "fuèlh de calcul ODS"
 
 #: freedesktop.org.xml.in:1152
 msgid "ODS spreadsheet (Flat XML)"
-msgstr "Fuèlh de calcul ODS (XML plat)"
+msgstr "fuèlh de calcul ODS (XML plat)"
 
 #: freedesktop.org.xml.in:1160
 msgid "ODS template"
-msgstr "Modèl ODS"
+msgstr "modèl ODS"
 
 #: freedesktop.org.xml.in:1175
 msgid "ODC chart"
-msgstr "Grafic ODC"
+msgstr "grafic ODC"
 
 #: freedesktop.org.xml.in:1190
 msgid "ODC template"
-msgstr "Modèl ODC"
+msgstr "modèl ODC"
 
 #: freedesktop.org.xml.in:1205
 msgid "ODF formula"
-msgstr "Formula ODF"
+msgstr "formula ODF"
 
 #: freedesktop.org.xml.in:1220
 msgid "ODF template"
-msgstr "Modèl ODF"
+msgstr "modèl ODF"
 
 #: freedesktop.org.xml.in:1235
 msgid "ODB database"
-msgstr "Basa de donadas ODB"
+msgstr "banca de donadas ODB"
 
 #: freedesktop.org.xml.in:1251
 msgid "ODI image"
-msgstr "Imatge ODI"
+msgstr "imatge ODI"
 
 #: freedesktop.org.xml.in:1266
 msgid "OpenOffice.org extension"
@@ -483,15 +482,15 @@ msgstr "Extension OpenOffice.org"
 
 #: freedesktop.org.xml.in:1272
 msgid "Android package"
-msgstr "Paquet Android"
+msgstr "paquet Android"
 
 #: freedesktop.org.xml.in:1277
 msgid "SIS package"
-msgstr "Paquet SIS"
+msgstr "paquet SIS"
 
 #: freedesktop.org.xml.in:1287
 msgid "SISX package"
-msgstr "Paquet SISX"
+msgstr "paquet SISX"
 
 #: freedesktop.org.xml.in:1297
 msgid "network packet capture"
@@ -499,7 +498,7 @@ msgstr "captura de paquet ret"
 
 #: freedesktop.org.xml.in:1309
 msgid "WordPerfect document"
-msgstr "Document WordPerfect"
+msgstr "document WordPerfect"
 
 #: freedesktop.org.xml.in:1325
 msgid "YouTube media archive"
@@ -515,15 +514,15 @@ msgstr "fichièr de donadas SPSS"
 
 #: freedesktop.org.xml.in:1352
 msgid "XBEL bookmarks"
-msgstr "Marcapaginas XBEL"
+msgstr "marcapaginas XBEL"
 
 #: freedesktop.org.xml.in:1363
 msgid "7-zip archive"
-msgstr "Archiu 7-zip"
+msgstr "archiu 7-zip"
 
 #: freedesktop.org.xml.in:1371
 msgid "AbiWord document"
-msgstr "Document AbiWord"
+msgstr "document AbiWord"
 
 #: freedesktop.org.xml.in:1385
 msgid "CD image cuesheet"
@@ -531,39 +530,39 @@ msgstr "indèx de pistas de CD"
 
 #: freedesktop.org.xml.in:1391
 msgid "Lotus AmiPro document"
-msgstr "Document Lotus AmiPro"
+msgstr "document Lotus AmiPro"
 
 #: freedesktop.org.xml.in:1396
 msgid "AportisDoc document"
-msgstr "Document AportisDoc"
+msgstr "document AportisDoc"
 
 #: freedesktop.org.xml.in:1407
 msgid "Applix Spreadsheets spreadsheet"
-msgstr "Fuèlh de calcul Applix"
+msgstr "fuèlh de calcul Applix"
 
 #: freedesktop.org.xml.in:1418
 msgid "Applix Words document"
-msgstr "Document Applix Words"
+msgstr "document Applix Words"
 
 #: freedesktop.org.xml.in:1428
 msgid "ARC archive"
-msgstr "Archiu ARC"
+msgstr "archiu ARC"
 
 #: freedesktop.org.xml.in:1440
 msgid "AR archive"
-msgstr "Archiu AR"
+msgstr "archiu AR"
 
 #: freedesktop.org.xml.in:1450
 msgid "ARJ archive"
-msgstr "Archiu ARJ"
+msgstr "archiu ARJ"
 
 #: freedesktop.org.xml.in:1460
 msgid "ASP page"
-msgstr "Pagina ASP"
+msgstr "pagina ASP"
 
 #: freedesktop.org.xml.in:1468
 msgid "AWK script"
-msgstr "Escript AWK"
+msgstr "escript AWK"
 
 #: freedesktop.org.xml.in:1487
 msgid "BCPIO document"
@@ -571,11 +570,11 @@ msgstr "Document BCPIO"
 
 #: freedesktop.org.xml.in:1494
 msgid "BitTorrent seed file"
-msgstr "Fichièr grana BitTorrent"
+msgstr "fichièr grana BitTorrent"
 
 #: freedesktop.org.xml.in:1501
 msgid "Blender scene"
-msgstr "Scèna Blender"
+msgstr "scèna Blender"
 
 #: freedesktop.org.xml.in:1511
 msgid "TeX DVI document (bzip-compressed)"
@@ -604,19 +603,19 @@ msgstr "Archiu Comic Book"
 
 #: freedesktop.org.xml.in:1575
 msgid "Lrzip archive"
-msgstr "Archiu lrzip"
+msgstr "archiu lrzip"
 
 #: freedesktop.org.xml.in:1583
 msgid "Tar archive (lrzip-compressed)"
-msgstr "Archiu tar (compressat lrzip)"
+msgstr "archiu Tar (compressat amb lrzip)"
 
 #: freedesktop.org.xml.in:1590
 msgid "Apple disk image"
-msgstr "Imatge disc Apple"
+msgstr "imatge disc Apple"
 
 #: freedesktop.org.xml.in:1594
 msgid "Raw disk image"
-msgstr "Imatge disc Raw"
+msgstr "imatge disc Raw"
 
 #: freedesktop.org.xml.in:1599
 msgid "Floppy disk image"
@@ -624,7 +623,7 @@ msgstr "imatge disc disqueta"
 
 #: freedesktop.org.xml.in:1606
 msgid "Raw disk image (XZ-compressed)"
-msgstr "Imatge disc Raw (compression XZ)"
+msgstr "imatge disc Raw (compressat amb XZ)"
 
 #: freedesktop.org.xml.in:1612
 msgid "raw CD image"
@@ -636,15 +635,15 @@ msgstr "paquet d’aplicacion AppImage"
 
 #: freedesktop.org.xml.in:1636
 msgid "CD Table Of Contents"
-msgstr "Ensenhador de CD"
+msgstr "ensenhador de CD"
 
 #: freedesktop.org.xml.in:1651
 msgid "PGN chess game notation"
-msgstr "Notacion de jòc d'escacs PGN"
+msgstr "notacion de jòc d'escacs PGN"
 
 #: freedesktop.org.xml.in:1663
 msgid "CHM document"
-msgstr "Document CHM"
+msgstr "document CHM"
 
 #: freedesktop.org.xml.in:1671
 msgid "Java byte code"
@@ -652,11 +651,11 @@ msgstr "Còdi Java binari"
 
 #: freedesktop.org.xml.in:1674
 msgid "UNIX-compressed file"
-msgstr "Fichièr compressat UNIX"
+msgstr "fichièr compressat UNIX"
 
 #: freedesktop.org.xml.in:1682
 msgid "Tar archive (gzip-compressed)"
-msgstr "Archiu tar (compressat gzip)"
+msgstr "archiu Tar (compressat amb gzip)"
 
 #: freedesktop.org.xml.in:1689
 msgid "program crash data"
@@ -664,39 +663,42 @@ msgstr "donadas de plantage de programa"
 
 #: freedesktop.org.xml.in:1708
 msgid "CPIO archive"
-msgstr "Archiu CPIO"
+msgstr "archiu CPIO"
 
 #: freedesktop.org.xml.in:1719
 msgid "CPIO archive (gzip-compressed)"
-msgstr "Archiu CPIO (compressat gzip)"
+msgstr "archiu CPIO (compressat amb gzip)"
 
 #: freedesktop.org.xml.in:1725
 msgid "C shell script"
-msgstr "Escript C shell"
+msgstr "escript C shell"
 
 #: freedesktop.org.xml.in:1738
 msgid "Xbase document"
-msgstr "Document Xbase"
+msgstr "document Xbase"
 
 #: freedesktop.org.xml.in:1746
 msgid "ECMAScript program"
-msgstr "Programa ECMAEscript"
+msgstr "programa ECMAScript"
 
 #. Translate this to Mega-CD if the console was known as such in your locale
-#. Should be Mega-CD in all but en_US, Mexico, Canada and Brazil: https://en.wikipedia.org/wiki/Sega_CD
+#. Should be Mega-CD in all but en_US, Mexico, Canada and Brazil:
+#. https://en.wikipedia.org/wiki/Sega_CD
 #: freedesktop.org.xml.in:1756
 msgid "Sega CD disc image"
 msgstr "imatge disc Sega CD"
 
-#. Translate this to Kids Computer Pico if the console was known as such in your locale
-#. Should be Sega Pico in all but Japan: https://en.wikipedia.org/wiki/Sega_Pico
+#. Translate this to Kids Computer Pico if the console was known as such in
+#. your locale
+#. Should be Sega Pico in all but Japan:
+#. https://en.wikipedia.org/wiki/Sega_Pico
 #: freedesktop.org.xml.in:1772
 msgid "Sega Pico ROM"
 msgstr "ROM Sega Pico"
 
 #: freedesktop.org.xml.in:1779
 msgid "Sega Saturn disc image"
-msgstr "Imatge disc Sega Saturn"
+msgstr "imatge disc Sega Saturn"
 
 #: freedesktop.org.xml.in:1788
 msgid "Dreamcast disc image"
@@ -712,15 +714,15 @@ msgstr "ROM PC Engine"
 
 #: freedesktop.org.xml.in:1803
 msgid "Wii disc image"
-msgstr "Imatge disc Wii"
+msgstr "imatge disc Wii"
 
 #: freedesktop.org.xml.in:1816
 msgid "WiiWare bundle"
-msgstr "Lòt WiiWare"
+msgstr "lòt WiiWare"
 
 #: freedesktop.org.xml.in:1826
 msgid "GameCube disc image"
-msgstr "Imatge disc GameCube"
+msgstr "imatge disc GameCube"
 
 #: freedesktop.org.xml.in:1835
 msgid "Thomson Mémo7 cartridge"
@@ -740,7 +742,7 @@ msgstr "imatge disc disqueta SAP Thomson"
 
 #: freedesktop.org.xml.in:1867
 msgid "Debian package"
-msgstr "Paquet Debian"
+msgstr "paquet Debian"
 
 #: freedesktop.org.xml.in:1880
 msgid "Qt Designer interface document"
@@ -748,7 +750,7 @@ msgstr "document d'interfàcia Qt Designer"
 
 #: freedesktop.org.xml.in:1890
 msgid "Qt Markup Language file"
-msgstr "Fichièr lenga Qt Markup"
+msgstr "fichièr Qt Markup Language"
 
 #: freedesktop.org.xml.in:1905
 msgid "desktop configuration file"
@@ -756,31 +758,31 @@ msgstr "Fichièr de configuracion desktop"
 
 #: freedesktop.org.xml.in:1920
 msgid "FictionBook document"
-msgstr "Document FictionBook"
+msgstr "document FictionBook"
 
 #: freedesktop.org.xml.in:1930
 msgid "Compressed FictionBook document"
-msgstr "Document FictionBook compressat"
+msgstr "document FictionBook compressat"
 
 #: freedesktop.org.xml.in:1941
 msgid "Dia diagram"
-msgstr "Diagrama Dia"
+msgstr "diagrama Dia"
 
 #: freedesktop.org.xml.in:1951
 msgid "Dia shape"
-msgstr "Forma Dia"
+msgstr "forma Dia"
 
 #: freedesktop.org.xml.in:1961
 msgid "TeX DVI document"
-msgstr "Document TeX DVI"
+msgstr "document TeX DVI"
 
 #: freedesktop.org.xml.in:1971
 msgid "Enlightenment theme"
-msgstr "Tèma per Enlightenment"
+msgstr "tèma Enlightenment"
 
 #: freedesktop.org.xml.in:1975
 msgid "Egon Animator animation"
-msgstr "Animacion Egon Animator"
+msgstr "animacion Egon Animator"
 
 #: freedesktop.org.xml.in:1980
 msgid "executable"
@@ -788,7 +790,7 @@ msgstr "executable"
 
 #: freedesktop.org.xml.in:2001
 msgid "FLTK Fluid file"
-msgstr "Fichièr Fluid FLTK"
+msgstr "fichièr Fluid FLTK"
 
 #: freedesktop.org.xml.in:2012
 msgid "WOFF font"
@@ -800,7 +802,7 @@ msgstr "polissa WOFF2"
 
 #: freedesktop.org.xml.in:2033
 msgid "PostScript type-1 font"
-msgstr "polissa Postescript tipe-1"
+msgstr "polissa PostScript tipe-1"
 
 #: freedesktop.org.xml.in:2049
 msgid "Adobe font metrics"
@@ -828,7 +830,7 @@ msgstr "polissa consòla Linux PSF"
 
 #: freedesktop.org.xml.in:2093
 msgid "Linux PSF console font (gzip-compressed)"
-msgstr "polissa consòla Linux PSF (compressat gzip)"
+msgstr "polissa consòla Linux PSF (compressada amb gzip)"
 
 #: freedesktop.org.xml.in:2099
 msgid "PCF font"
@@ -856,7 +858,7 @@ msgstr "metricas de polissa TeX"
 
 #: freedesktop.org.xml.in:2153
 msgid "TrueType font"
-msgstr "polissa Truetype"
+msgstr "polissa TrueType"
 
 #: freedesktop.org.xml.in:2164
 msgid "Font collection"
@@ -864,7 +866,7 @@ msgstr "collecion de polissas"
 
 #: freedesktop.org.xml.in:2169
 msgid "TrueType XML font"
-msgstr "polissa Truetype XML"
+msgstr "polissa TrueType XML"
 
 #: freedesktop.org.xml.in:2178
 msgid "V font"
@@ -872,11 +874,11 @@ msgstr "polissa V"
 
 #: freedesktop.org.xml.in:2185
 msgid "Adobe FrameMaker document"
-msgstr "Document Adobe FrameMaker"
+msgstr "document Adobe FrameMaker"
 
 #: freedesktop.org.xml.in:2200
 msgid "Game Boy ROM"
-msgstr "ROM de Game Boy"
+msgstr "ROM Game Boy"
 
 #: freedesktop.org.xml.in:2211
 msgid "Game Boy Color ROM"
@@ -892,16 +894,20 @@ msgstr "ROM Virtual Boy"
 
 #: freedesktop.org.xml.in:2233
 msgid "GDBM database"
-msgstr "Basa de donadas GDBM"
+msgstr "banca de donadas GDBM"
 
-#. Translate this to Mega Drive if the console was known as such in your locale
-#. Should be Mega Drive in all but en_US, Mexico and Canada: https://en.wikipedia.org/wiki/Sega_Genesis#History
+#. Translate this to Mega Drive if the console was known as such in your
+#. locale
+#. Should be Mega Drive in all but en_US, Mexico and Canada:
+#. https://en.wikipedia.org/wiki/Sega_Genesis#History
 #: freedesktop.org.xml.in:2245
 msgid "Genesis ROM"
-msgstr "ROM Genesis"
+msgstr "ROM Mega Drive/Genesis"
 
-#. Translate this to Super 32X, Mega Drive 32X or Mega 32X if the system was known as such in your locale
-#. Should be Super 32X in Japan, Mega Drive 32X in PAL region and Mega 32X in Brazil: https://en.wikipedia.org/wiki/32X
+#. Translate this to Super 32X, Mega Drive 32X or Mega 32X if the system was
+#. known as such in your locale
+#. Should be Super 32X in Japan, Mega Drive 32X in PAL region and Mega 32X in
+#. Brazil: https://en.wikipedia.org/wiki/32X
 #: freedesktop.org.xml.in:2260
 msgid "Genesis 32X ROM"
 msgstr "ROM Mega Drive 32X"
@@ -916,63 +922,63 @@ msgstr "document d'interfàcia GTK+ Builder"
 
 #: freedesktop.org.xml.in:2287
 msgid "Glade project"
-msgstr "Projècte Glade"
+msgstr "projècte Glade"
 
 #: freedesktop.org.xml.in:2296
 msgid "GnuCash financial data"
-msgstr "Donadas financièras GnuCash"
+msgstr "donadas financières GnuCash"
 
 #: freedesktop.org.xml.in:2303
 msgid "Gnumeric spreadsheet"
-msgstr "Fuèlh de calcul Gnumeric"
+msgstr "fuèlh de calcul Gnumeric"
 
 #: freedesktop.org.xml.in:2312
 msgid "Gnuplot document"
-msgstr "Document Gnuplot"
+msgstr "document Gnuplot"
 
 #: freedesktop.org.xml.in:2320
 msgid "Graphite scientific graph"
-msgstr "Graf Graphite scientific"
+msgstr "graphe Graphite scientific"
 
 #: freedesktop.org.xml.in:2325
 msgid "GTKtalog catalog"
-msgstr "Catalòg Gtktalog"
+msgstr "catalòg Gtktalog"
 
 #: freedesktop.org.xml.in:2332
 msgid "TeX DVI document (gzip-compressed)"
-msgstr "Document DVI TeX (compressat gzip)"
+msgstr "document DVI TeX (compressat amb gzip)"
 
 #: freedesktop.org.xml.in:2338
 msgid "Gzip archive"
-msgstr "Archiu gzip"
+msgstr "archiu gzip"
 
 #: freedesktop.org.xml.in:2347
 msgid "PDF document (gzip-compressed)"
-msgstr "Document PDF (compressat gzip)"
+msgstr "document PDF (compressat amb gzip)"
 
 #: freedesktop.org.xml.in:2353
 msgid "PostScript document (gzip-compressed)"
-msgstr "Document PostEscript (compressat gzip)"
+msgstr "document PostScript (compressat amb gzip)"
 
 #: freedesktop.org.xml.in:2359
 msgid "HDF document"
-msgstr "Document HDF"
+msgstr "document HDF"
 
 #: freedesktop.org.xml.in:2374
 msgid "IFF file"
-msgstr "Fichièr IFF"
+msgstr "fichièr IFF"
 
 #: freedesktop.org.xml.in:2382
 msgid "iPod firmware"
-msgstr "Firmware iPod"
+msgstr "firmware iPod"
 
 #: freedesktop.org.xml.in:2388
 msgid "Java archive"
-msgstr "Archiu Java"
+msgstr "archiu Java"
 
 #: freedesktop.org.xml.in:2396
 msgid "Java class"
-msgstr "Classa Java"
+msgstr "classa Java"
 
 #: freedesktop.org.xml.in:2408
 msgid "Groovy source code"
@@ -984,39 +990,39 @@ msgstr "escript Gradle"
 
 #: freedesktop.org.xml.in:2422
 msgid "JNLP file"
-msgstr "Fichièr JNLP"
+msgstr "fichièr JNLP"
 
 #: freedesktop.org.xml.in:2433
 msgid "Java keystore"
-msgstr "Emmagazinatge de claus Java"
+msgstr "emmagazinatge de claus Java"
 
 #: freedesktop.org.xml.in:2442
 msgid "Java JCE keystore"
-msgstr "Emmagazinatge de claus Java JCE"
+msgstr "emmagazinatge de claus Java JCE"
 
 #: freedesktop.org.xml.in:2451
 msgid "Pack200 Java archive"
-msgstr "Archiu Java Pack200"
+msgstr "archiu Java Pack200"
 
 #: freedesktop.org.xml.in:2459
 msgid "JavaScript program"
-msgstr "Programa JavaEscript"
+msgstr "programa JavaScript"
 
 #: freedesktop.org.xml.in:2481
 msgid "JSON document"
-msgstr "Document JSON"
+msgstr "document JSON"
 
 #: freedesktop.org.xml.in:2489
 msgid "JRD document"
-msgstr "Document JRD"
+msgstr "document JRD"
 
 #: freedesktop.org.xml.in:2497
 msgid "JSON patch"
-msgstr "Correctiu JSON"
+msgstr "correctiu JSON"
 
 #: freedesktop.org.xml.in:2505
 msgid "JSON-LD document"
-msgstr "Document JSON-LD"
+msgstr "document JSON-LD"
 
 #: freedesktop.org.xml.in:2513
 msgid "Jupyter notebook document"
@@ -1024,19 +1030,19 @@ msgstr "document de quasernet Jupyter"
 
 #: freedesktop.org.xml.in:2524
 msgid "CoffeeScript document"
-msgstr "Document CoffeScript"
+msgstr "document CoffeeScript"
 
 #: freedesktop.org.xml.in:2530
 msgid "JBuilder project"
-msgstr "Projècte JBuilder"
+msgstr "projècte JBuilder"
 
 #: freedesktop.org.xml.in:2536
 msgid "Karbon14 drawing"
-msgstr "Dessenh Karbon14"
+msgstr "dessenh Karbon14"
 
 #: freedesktop.org.xml.in:2553
 msgid "KChart chart"
-msgstr "Grafic KChart"
+msgstr "grafic KChart"
 
 #: freedesktop.org.xml.in:2570
 msgid "Kexi settings"
@@ -1052,43 +1058,43 @@ msgstr "fichièr de basa de donadas Kexi"
 
 #: freedesktop.org.xml.in:2590
 msgid "KFormula formula"
-msgstr "Formula KFormula"
+msgstr "formula KFormula"
 
 #: freedesktop.org.xml.in:2607
 msgid "KIllustrator drawing"
-msgstr "Dessenh KIllustrator"
+msgstr "dessenh KIllustrator"
 
 #: freedesktop.org.xml.in:2619
 msgid "Kivio flowchart"
-msgstr "Diagrama de flux Kivio"
+msgstr "diagrama de flux Kivio"
 
 #: freedesktop.org.xml.in:2636
 msgid "Kontour drawing"
-msgstr "Dessenh Kontour"
+msgstr "dessenh Kontour"
 
 #: freedesktop.org.xml.in:2653
 msgid "KPovModeler scene"
-msgstr "Scèna KPovModeler"
+msgstr "scène KPovModeler"
 
 #: freedesktop.org.xml.in:2658
 msgid "KPresenter presentation"
-msgstr "Presentacion KPresenter"
+msgstr "presentacion KPresenter"
 
 #: freedesktop.org.xml.in:2676
 msgid "Krita document"
-msgstr "Document Krita"
+msgstr "document Krita"
 
 #: freedesktop.org.xml.in:2693
 msgid "KSpread spreadsheet"
-msgstr "Fuèlh de calcul KSpread"
+msgstr "fuèlh de calcul KSpread"
 
 #: freedesktop.org.xml.in:2710
 msgid "KSpread spreadsheet (encrypted)"
-msgstr "Fuèlh de calcul KSpread (chifrada)"
+msgstr "fuèlh de calcul KSpread (chifrada)"
 
 #: freedesktop.org.xml.in:2717
 msgid "KSysV init package"
-msgstr "Paquet d'initializacion KSysV"
+msgstr "paquet d'initializacion KSysV"
 
 #: freedesktop.org.xml.in:2726
 msgid "Kugar document"
@@ -1096,19 +1102,19 @@ msgstr "Document Kugar"
 
 #: freedesktop.org.xml.in:2731
 msgid "KWord document"
-msgstr "Document KWord"
+msgstr "document KWord"
 
 #: freedesktop.org.xml.in:2749
 msgid "KWord document (encrypted)"
-msgstr "Document KWord (chifrat)"
+msgstr "document KWord (chifrat)"
 
 #: freedesktop.org.xml.in:2756
 msgid "LHA archive"
-msgstr "Archiu LHA"
+msgstr "archiu LHA"
 
 #: freedesktop.org.xml.in:2777
 msgid "LHZ archive"
-msgstr "Archiu LHZ"
+msgstr "archiu LHZ"
 
 #: freedesktop.org.xml.in:2782
 msgid "message catalog"
@@ -1116,23 +1122,23 @@ msgstr "Catalòg de messatges"
 
 #: freedesktop.org.xml.in:2792
 msgid "LyX document"
-msgstr "Document LyX"
+msgstr "document LyX"
 
 #: freedesktop.org.xml.in:2802
 msgid "LZ4 archive"
-msgstr "Archiu LZ4"
+msgstr "archiu LZ4"
 
 #: freedesktop.org.xml.in:2811
 msgid "Tar archive (LZ4-compressed)"
-msgstr "archiu Tar (compression LZ4)"
+msgstr "archiu Tar (compressat amb LZ4)"
 
 #: freedesktop.org.xml.in:2817
 msgid "Lzip archive"
-msgstr "Archiu lzip"
+msgstr "archiu lzip"
 
 #: freedesktop.org.xml.in:2825
 msgid "Tar archive (lzip-compressed)"
-msgstr "archiu Tar (compression lzip)"
+msgstr "archiu Tar (compressat amb lzip)"
 
 #: freedesktop.org.xml.in:2831
 msgid "PDF document (lzip-compressed)"
@@ -1140,71 +1146,71 @@ msgstr "document PDF (compressat amb lzip)"
 
 #: freedesktop.org.xml.in:2837
 msgid "LZMA archive"
-msgstr "Archiu LZMA"
+msgstr "archiu LZMA"
 
 #: freedesktop.org.xml.in:2844
 msgid "Tar archive (LZMA-compressed)"
-msgstr "Archiu tar (compression LZMA)"
+msgstr "archiu Tar (compressat amb LZMA)"
 
 #: freedesktop.org.xml.in:2851
 msgid "LZO archive"
-msgstr "Archiu LZO"
+msgstr "archiu LZO"
 
 #: freedesktop.org.xml.in:2861
 msgid "Qpress archive"
-msgstr "Archiu Qpress"
+msgstr "archiu Qpress"
 
 #: freedesktop.org.xml.in:2869
 msgid "XAR archive"
-msgstr "Archiu XAR"
+msgstr "archiu XAR"
 
 #: freedesktop.org.xml.in:2881
 msgid "Zlib archive"
-msgstr "Archiu Zlib"
+msgstr "archiu Zlib"
 
 #: freedesktop.org.xml.in:2886
 msgid "MagicPoint presentation"
-msgstr "Presentacion MagicPoint"
+msgstr "presentacion MagicPoint"
 
 #: freedesktop.org.xml.in:2892
 msgid "Macintosh MacBinary file"
-msgstr "Fichièr Macintosh MacBinary"
+msgstr "fichièr Macintosh MacBinary"
 
 #: freedesktop.org.xml.in:2899
 msgid "Matroska stream"
-msgstr "Flux Matroska"
+msgstr "flux Matroska"
 
 #: freedesktop.org.xml.in:2913
 msgid "Matroska video"
-msgstr "Vidèo Matroska"
+msgstr "vidèo Matroska"
 
 #: freedesktop.org.xml.in:2918
 msgid "Matroska 3D video"
-msgstr "Vidèo Matroska 3D"
+msgstr "vidèo Matroska 3D"
 
 #: freedesktop.org.xml.in:2923
 msgid "Matroska audio"
-msgstr "Àudio Matroska"
+msgstr "àudio Matroska"
 
 #: freedesktop.org.xml.in:2928
 msgid "WebM video"
-msgstr "Vidèo WebM"
+msgstr "vidèo WebM"
 
 #: freedesktop.org.xml.in:2942
 msgid "WebM audio"
-msgstr "Àudio WebM"
+msgstr "àudio WebM"
 
 #: freedesktop.org.xml.in:2946
 msgid "MHTML web archive"
-msgstr "Archiu web MHTML"
+msgstr "archiu web MHTML"
 
 #: freedesktop.org.xml.in:2954
 msgid "MXF video"
-msgstr "Vidèo MXF"
+msgstr "vidèo MXF"
 
 #: freedesktop.org.xml.in:2964
 msgid "OCL file"
-msgstr "Fichièr OCL"
+msgstr "fichièr OCL"
 
 #: freedesktop.org.xml.in:2971
 msgid "COBOL source code"
@@ -1212,15 +1218,15 @@ msgstr "còdi font COBOL"
 
 #: freedesktop.org.xml.in:2979
 msgid "Mobipocket e-book"
-msgstr "Libre electronic Mobipocket"
+msgstr "libre numeric Mobipocket"
 
 #: freedesktop.org.xml.in:2993
 msgid "Adobe FrameMaker MIF document"
-msgstr "Document MIF Adobe FrameMaker"
+msgstr "document MIF Adobe FrameMaker"
 
 #: freedesktop.org.xml.in:2997
 msgid "Mozilla bookmarks"
-msgstr "Marcapaginas Mozilla"
+msgstr "marcapaginas Mozilla"
 
 #: freedesktop.org.xml.in:3006
 msgid "DOS/Windows executable"
@@ -1228,7 +1234,7 @@ msgstr "Executable DOS/Windows"
 
 #: freedesktop.org.xml.in:3014
 msgid "Internet shortcut"
-msgstr "Acorchi Internet"
+msgstr "acorchi Internet"
 
 #: freedesktop.org.xml.in:3024
 msgid "WRI document"
@@ -1236,11 +1242,11 @@ msgstr "Document WRI"
 
 #: freedesktop.org.xml.in:3029
 msgid "MSX ROM"
-msgstr "ROM de MSX"
+msgstr "ROM MSX"
 
 #: freedesktop.org.xml.in:3034
 msgid "M4 macro"
-msgstr "Macro M4"
+msgstr "macro M4"
 
 #: freedesktop.org.xml.in:3040
 msgid "Nintendo64 ROM"
@@ -1248,7 +1254,7 @@ msgstr "ROM Nintendo64"
 
 #: freedesktop.org.xml.in:3055
 msgid "Nautilus link"
-msgstr "Ligam Nautilus"
+msgstr "ligam Nautilus"
 
 #: freedesktop.org.xml.in:3063
 msgid "Neo-Geo Pocket ROM"
@@ -1265,11 +1271,11 @@ msgstr "ROM NES"
 
 #: freedesktop.org.xml.in:3094
 msgid "Unidata NetCDF document"
-msgstr "Document Unidata NetCDF"
+msgstr "document Unidata NetCDF"
 
 #: freedesktop.org.xml.in:3102
 msgid "NewzBin usenet index"
-msgstr "Indèx Usenet de NewzBin"
+msgstr "indèx usenet NewzBin"
 
 #: freedesktop.org.xml.in:3110
 msgid "object code"
@@ -1277,7 +1283,7 @@ msgstr "Còdi objècte"
 
 #: freedesktop.org.xml.in:3127
 msgid "Annodex exchange format"
-msgstr "Format d'escambi Annodex"
+msgstr "format d'escambi Annodex"
 
 #: freedesktop.org.xml.in:3140
 msgid "Annodex video"
@@ -1289,7 +1295,7 @@ msgstr "àudio Annodex"
 
 #: freedesktop.org.xml.in:3166
 msgid "Ogg multimedia file"
-msgstr "Fichièr multimèdia Ogg"
+msgstr "fichièr multimèdia Ogg"
 
 #: freedesktop.org.xml.in:3175
 msgid "Ogg audio"
@@ -1301,71 +1307,71 @@ msgstr "vidèo Ogg"
 
 #: freedesktop.org.xml.in:3196
 msgid "Ogg Vorbis audio"
-msgstr "Àudio Ogg Vorbis"
+msgstr "àudio Ogg Vorbis"
 
 #: freedesktop.org.xml.in:3209
 msgid "Ogg FLAC audio"
-msgstr "Àudio Ogg FLAC"
+msgstr "àudio Ogg FLAC"
 
 #: freedesktop.org.xml.in:3224
 msgid "Opus audio"
-msgstr "Àudio Opus"
+msgstr "àudio Opus"
 
 #: freedesktop.org.xml.in:3234
 msgid "Ogg Speex audio"
-msgstr "Àudio Ogg Speex"
+msgstr "àudio Ogg Speex"
 
 #: freedesktop.org.xml.in:3245
 msgid "Speex audio"
-msgstr "Àudio Speex"
+msgstr "àudio Speex"
 
 #: freedesktop.org.xml.in:3252
 msgid "Ogg Theora video"
-msgstr "Vidèo Ogg Theora"
+msgstr "vidèo Ogg Theora"
 
 #: freedesktop.org.xml.in:3263
 msgid "OGM video"
-msgstr "Vidèo OGM"
+msgstr "vidèo OGM"
 
 #: freedesktop.org.xml.in:3276
 msgid "OLE2 compound document storage"
-msgstr "Document d'emmagazinatge compausat OLE2"
+msgstr "document d'emmagazinatge compausat OLE2"
 
 #: freedesktop.org.xml.in:3284
 msgid "Microsoft Publisher document"
-msgstr "Document Microsoft Publisher"
+msgstr "document Microsoft Publisher"
 
 #: freedesktop.org.xml.in:3289
 msgid "Windows Installer package"
-msgstr "Paquet d'installacion Windows"
+msgstr "paquet d'installacion Windows"
 
 #: freedesktop.org.xml.in:3294
 msgid "GNU Oleo spreadsheet"
-msgstr "Fuèlh de calcul GNU Oleo"
+msgstr "fuèlh de calcul GNU Oleo"
 
 #: freedesktop.org.xml.in:3302
 msgid "PAK archive"
-msgstr "Archiu PAK"
+msgstr "archiu PAK"
 
 #: freedesktop.org.xml.in:3310
 msgid "Palm OS database"
-msgstr "Basa de donadas Palm OS"
+msgstr "banca de donadas Palm OS"
 
 #: freedesktop.org.xml.in:3318
 msgid "Parchive archive"
-msgstr "Archiu Parchive"
+msgstr "archiu Parchive"
 
 #: freedesktop.org.xml.in:3329
 msgid "PEF executable"
-msgstr "Executable PEF"
+msgstr "executable PEF"
 
 #: freedesktop.org.xml.in:3336
 msgid "Perl script"
-msgstr "Escript Perl"
+msgstr "escript Perl"
 
 #: freedesktop.org.xml.in:3365
 msgid "PHP script"
-msgstr "Escript PHP"
+msgstr "escript PHP"
 
 #: freedesktop.org.xml.in:3378
 msgid "PKCS#7 certificate bundle"
@@ -1373,15 +1379,15 @@ msgstr "lòt de certificats PKCS#7"
 
 #: freedesktop.org.xml.in:3385
 msgid "PKCS#12 certificate bundle"
-msgstr "Lòt de certificats PKCS#12"
+msgstr "lòt de certificats PKCS#12"
 
 #: freedesktop.org.xml.in:3393
 msgid "PlanPerfect spreadsheet"
-msgstr "Fuèlh de calcul PlanPerfect"
+msgstr "fuèlh de calcul PlanPerfect"
 
 #: freedesktop.org.xml.in:3398
 msgid "Pocket Word document"
-msgstr "Document Pocket Word"
+msgstr "document Pocket Word"
 
 #: freedesktop.org.xml.in:3406
 msgid "profiler results"
@@ -1389,19 +1395,19 @@ msgstr "Resultats de perfilador"
 
 #: freedesktop.org.xml.in:3412
 msgid "Pathetic Writer document"
-msgstr "Document Pathetic Writer"
+msgstr "document Pathetic Writer"
 
 #: freedesktop.org.xml.in:3417
 msgid "Python bytecode"
-msgstr "Bytecode Python"
+msgstr "bytecode Python"
 
 #: freedesktop.org.xml.in:3425
 msgid "QtiPlot document"
-msgstr "Document QtiPlot"
+msgstr "document QtiPlot"
 
 #: freedesktop.org.xml.in:3435
 msgid "Quattro Pro spreadsheet"
-msgstr "Fuèlh de calcul Quattro Pro"
+msgstr "fuèlh de calcul Quattro Pro"
 
 #: freedesktop.org.xml.in:3442
 msgid "QuickTime playlist"
@@ -1409,19 +1415,19 @@ msgstr "lista de lectura QuickTime"
 
 #: freedesktop.org.xml.in:3457
 msgid "Quicken document"
-msgstr "Document Quicken"
+msgstr "document Quicken"
 
 #: freedesktop.org.xml.in:3462
 msgid "RAR archive"
-msgstr "Archiu RAR"
+msgstr "archiu RAR"
 
 #: freedesktop.org.xml.in:3474
 msgid "DAR archive"
-msgstr "Archiu DAR"
+msgstr "archiu DAR"
 
 #: freedesktop.org.xml.in:3482
 msgid "Alzip archive"
-msgstr "Archiu alzip"
+msgstr "archiu alzip"
 
 #: freedesktop.org.xml.in:3490
 msgid "rejected patch"
@@ -1429,27 +1435,27 @@ msgstr "Correctiu regetat"
 
 #: freedesktop.org.xml.in:3497
 msgid "RPM package"
-msgstr "Paquet RPM"
+msgstr "paquet RPM"
 
 #: freedesktop.org.xml.in:3506
 msgid "Source RPM package"
-msgstr "Paquet font RPM"
+msgstr "paquet font RPM"
 
 #: freedesktop.org.xml.in:3513
 msgid "Ruby script"
-msgstr "Escript Ruby"
+msgstr "escript Ruby"
 
 #: freedesktop.org.xml.in:3524
 msgid "Markaby script"
-msgstr "Escript Markaby"
+msgstr "escript Markaby"
 
 #: freedesktop.org.xml.in:3530
 msgid "Rust source code"
-msgstr "Còdi font Rust"
+msgstr "còdi font Rust"
 
 #: freedesktop.org.xml.in:3535
 msgid "SC/Xspread spreadsheet"
-msgstr "Fuèlh de calcul SC/Xspread"
+msgstr "fuèlh de calcul SC/Xspread"
 
 #: freedesktop.org.xml.in:3542
 msgid "shell archive"
@@ -1469,62 +1475,64 @@ msgstr "Escript shell"
 
 #: freedesktop.org.xml.in:3594
 msgid "Shockwave Flash file"
-msgstr "Fichièr Shockwave Flash"
+msgstr "fichièr Shockwave Flash"
 
 #. translators: "Shorten" is the name of an audio codec
 #: freedesktop.org.xml.in:3607
 msgid "Shorten audio"
-msgstr "Àudio Shorten"
+msgstr "àudio Shorten"
 
 #: freedesktop.org.xml.in:3616
 msgid "Siag spreadsheet"
-msgstr "Fuèlh de calcul Siag"
+msgstr "fuèlh de calcul Siag"
 
 #: freedesktop.org.xml.in:3621
 msgid "Skencil document"
-msgstr "Document Skencil"
+msgstr "document Skencil"
 
 #: freedesktop.org.xml.in:3629
 msgid "Stampede package"
-msgstr "Paquet Stampede"
+msgstr "paquet Stampede"
 
 #: freedesktop.org.xml.in:3633
 msgid "SG-1000 ROM"
 msgstr "ROM SG-1000"
 
-#. Translate this to "Master System/Mark III" if the console was known as such in your locale (probably only in Japan)
+#. Translate this to "Master System/Mark III" if the console was known as such
+#. in your locale (probably only in Japan)
 #: freedesktop.org.xml.in:3639
 msgid "Master System ROM"
 msgstr "ROM Master System"
 
 #: freedesktop.org.xml.in:3651
 msgid "Game Gear ROM"
-msgstr "Rom Game Gear"
+msgstr "ROM Game Gear"
 
-#. Translate this as Super Famicom (in Far East Asia) or Super Nintendo (in Europe) if the console was known as such in your locale
+#. Translate this as Super Famicom (in Far East Asia) or Super Nintendo (in
+#. Europe) if the console was known as such in your locale
 #: freedesktop.org.xml.in:3665
 msgid "Super NES ROM"
 msgstr "ROM Super Nintendo"
 
 #: freedesktop.org.xml.in:3672
 msgid "StuffIt archive"
-msgstr "Archiu StuffIt"
+msgstr "archiu StuffIt"
 
 #: freedesktop.org.xml.in:3683
 msgid "SubRip subtitles"
-msgstr "Sostítols SubRip"
+msgstr "sostítols SubRip"
 
 #: freedesktop.org.xml.in:3695
 msgid "WebVTT subtitles"
-msgstr "Sostítols WebVTT"
+msgstr "sostítols WebVTT"
 
 #: freedesktop.org.xml.in:3706
 msgid "SAMI subtitles"
-msgstr "Sostítols SAMI"
+msgstr "sostítols SAMI"
 
 #: freedesktop.org.xml.in:3718
 msgid "MicroDVD subtitles"
-msgstr "Sostítols MicroDVD"
+msgstr "sostítols MicroDVD"
 
 #: freedesktop.org.xml.in:3728
 msgid "MPSub subtitles"
@@ -1532,43 +1540,43 @@ msgstr "Sostítols MPSub"
 
 #: freedesktop.org.xml.in:3738
 msgid "SSA subtitles"
-msgstr "Sostítols SSA"
+msgstr "sostítols SSA"
 
 #: freedesktop.org.xml.in:3750
 msgid "SubViewer subtitles"
-msgstr "Sostítols SubViewer"
+msgstr "sostítols SubViewer"
 
 #: freedesktop.org.xml.in:3758
 msgid "iMelody ringtone"
-msgstr "Sonariá iMelody"
+msgstr "sonariá iMelody"
 
 #: freedesktop.org.xml.in:3768
 msgid "SMAF audio"
-msgstr "Àudio SMAF"
+msgstr "àudio SMAF"
 
 #: freedesktop.org.xml.in:3780
 msgid "MRML playlist"
-msgstr "Lista de lectura MRML"
+msgstr "lista de lectura MRML"
 
 #: freedesktop.org.xml.in:3790
 msgid "XMF audio"
-msgstr "Àudio XMF"
+msgstr "àudio XMF"
 
 #: freedesktop.org.xml.in:3802
 msgid "SV4 CPIO archive"
-msgstr "Archiu SV4 CPIO"
+msgstr "archiu SV4 CPIO"
 
 #: freedesktop.org.xml.in:3807
 msgid "SV4 CPIO archive (with CRC)"
-msgstr "Archiu SV4 CPIO (avec CRC)"
+msgstr "archiu SV4 CPIO (avec CRC)"
 
 #: freedesktop.org.xml.in:3812
 msgid "Tar archive"
-msgstr "Archiu tar"
+msgstr "archiu tar"
 
 #: freedesktop.org.xml.in:3824
 msgid "Tar archive (compressed)"
-msgstr "Archiu tar (compressat)"
+msgstr "archiu Tar (compressat)"
 
 #: freedesktop.org.xml.in:3831
 msgid "generic font file"
@@ -1580,7 +1588,7 @@ msgstr "fichièr de polissas empaquetadas"
 
 #: freedesktop.org.xml.in:3841
 msgid "TGIF document"
-msgstr "Document TGIF"
+msgstr "document TGIF"
 
 #: freedesktop.org.xml.in:3849
 msgid "theme"
@@ -1588,7 +1596,7 @@ msgstr "Tèma"
 
 #: freedesktop.org.xml.in:3855
 msgid "ToutDoux document"
-msgstr "Document ToutDoux"
+msgstr "document ToutDoux"
 
 #: freedesktop.org.xml.in:3859
 msgid "backup file"
@@ -1596,7 +1604,7 @@ msgstr "Fichièr de salvament"
 
 #: freedesktop.org.xml.in:3867
 msgid "Troff document"
-msgstr "Document Troff"
+msgstr "document Troff"
 
 #: freedesktop.org.xml.in:3882
 msgid "Manpage manual document"
@@ -1608,15 +1616,15 @@ msgstr "Pagina de manual (compressat)"
 
 #: freedesktop.org.xml.in:3892
 msgid "Tar archive (LZO-compressed)"
-msgstr "Archiu tar (compression LZO)"
+msgstr "archiu Tar (compressat amb LZO)"
 
 #: freedesktop.org.xml.in:3899
 msgid "XZ archive"
-msgstr "Archiu XZ"
+msgstr "archiu XZ"
 
 #: freedesktop.org.xml.in:3907
 msgid "Tar archive (XZ-compressed)"
-msgstr "Archiu tar (compression XZ)"
+msgstr "archiu Tar (compressat amb XZ)"
 
 #: freedesktop.org.xml.in:3914
 msgid "Zstandard archive"
@@ -1628,7 +1636,7 @@ msgstr "archiu Tar (compressat amb Zstandard)"
 
 #: freedesktop.org.xml.in:3929
 msgid "PDF document (XZ-compressed)"
-msgstr "Document PDF (compressat XZ)"
+msgstr "document PDF (compressat XZ)"
 
 #: freedesktop.org.xml.in:3935
 msgid "Ustar archive"
@@ -1636,11 +1644,11 @@ msgstr "Archiu Ustar"
 
 #: freedesktop.org.xml.in:3940
 msgid "WAIS source code"
-msgstr "Còdi font WAIS"
+msgstr "còdi font WAIS"
 
 #: freedesktop.org.xml.in:3946
 msgid "WordPerfect/Drawperfect image"
-msgstr "Imatge WordPerfect/DrawPerfect"
+msgstr "imatge WordPerfect/DrawPerfect"
 
 #: freedesktop.org.xml.in:3951
 msgid "Bandai WonderSwan ROM"
@@ -1660,15 +1668,15 @@ msgstr "document void"
 
 #: freedesktop.org.xml.in:3972
 msgid "Zoo archive"
-msgstr "Archiu Zoo"
+msgstr "archiu zoo"
 
 #: freedesktop.org.xml.in:3980
 msgid "XHTML page"
-msgstr "Pagina XHTML"
+msgstr "pagina XHTML"
 
 #: freedesktop.org.xml.in:3998
 msgid "Zip archive"
-msgstr "Archiu zip"
+msgstr "archiu zip"
 
 #: freedesktop.org.xml.in:4008
 msgid "WIM disk image"
@@ -1676,11 +1684,11 @@ msgstr "imatge disc WIM"
 
 #: freedesktop.org.xml.in:4018
 msgid "Dolby Digital audio"
-msgstr "Àudio Dolby Digital"
+msgstr "àudio Dolby Digital"
 
 #: freedesktop.org.xml.in:4025
 msgid "DTS audio"
-msgstr "Àudio DTS"
+msgstr "àudio DTS"
 
 #: freedesktop.org.xml.in:4036
 msgid "DTSHD audio"
@@ -1688,35 +1696,35 @@ msgstr "Àudio DTSHD"
 
 #: freedesktop.org.xml.in:4045
 msgid "AMR audio"
-msgstr "Àudio AMR"
+msgstr "àudio AMR"
 
 #: freedesktop.org.xml.in:4056
 msgid "AMR-WB audio"
-msgstr "Àudio AMR-WB"
+msgstr "àudio AMR-WB"
 
 #: freedesktop.org.xml.in:4067
 msgid "ULAW (Sun) audio"
-msgstr "Àudio ULAW (Sun)"
+msgstr "àudio ULAW (Sun)"
 
 #: freedesktop.org.xml.in:4075
 msgid "Commodore 64 audio"
-msgstr "Àudio Commodore 64"
+msgstr "àudio Commodore 64"
 
 #: freedesktop.org.xml.in:4083
 msgid "PCM audio"
-msgstr "Àudio PCM"
+msgstr "àudio PCM"
 
 #: freedesktop.org.xml.in:4101
 msgid "AIFC audio"
-msgstr "Àudio AIFC"
+msgstr "àudio AIFC"
 
 #: freedesktop.org.xml.in:4113
 msgid "AIFF/Amiga/Mac audio"
-msgstr "Àudio AIFF/Amiga/Mac"
+msgstr "àudio AIFF/Amiga/Mac"
 
 #: freedesktop.org.xml.in:4125
 msgid "Monkey's audio"
-msgstr "Àudio Monkey"
+msgstr "àudio Monkey"
 
 #: freedesktop.org.xml.in:4132
 msgid "Audible.Com audio"
@@ -1724,23 +1732,23 @@ msgstr "àudio Audible.Com"
 
 #: freedesktop.org.xml.in:4144
 msgid "Impulse Tracker audio"
-msgstr "Àudio Impulse Tracker"
+msgstr "àudio Impulse Tracker"
 
 #: freedesktop.org.xml.in:4151
 msgid "FLAC audio"
-msgstr "Àudio FLAC"
+msgstr "àudio FLAC"
 
 #: freedesktop.org.xml.in:4159
 msgid "WavPack audio"
-msgstr "Àudio WavPack"
+msgstr "àudio WavPack"
 
 #: freedesktop.org.xml.in:4167
 msgid "WavPack audio correction file"
-msgstr "Fichièr de correccion àudio WavPack"
+msgstr "fichièr de correccion àudio WavPack"
 
 #: freedesktop.org.xml.in:4174
 msgid "MIDI audio"
-msgstr "Àudio MIDI"
+msgstr "àudio MIDI"
 
 #: freedesktop.org.xml.in:4184
 msgid "compressed Tracker audio"
@@ -1748,7 +1756,7 @@ msgstr "Àudio Tracker compressat"
 
 #: freedesktop.org.xml.in:4191
 msgid "AAC audio"
-msgstr "Àudio AAC"
+msgstr "àudio AAC"
 
 #: freedesktop.org.xml.in:4204
 msgid "USAC audio"
@@ -1756,7 +1764,7 @@ msgstr "àudio USAC"
 
 #: freedesktop.org.xml.in:4211
 msgid "MPEG-4 audio"
-msgstr "Àudio MPEG-4"
+msgstr "àudio MPEG-4"
 
 #: freedesktop.org.xml.in:4221
 msgid "MPEG-4 ringtone"
@@ -1764,31 +1772,31 @@ msgstr "sonariá MPEG-4"
 
 #: freedesktop.org.xml.in:4226
 msgid "MPEG-4 video"
-msgstr "Vidèo MPEG-4"
+msgstr "vidèo MPEG-4"
 
 #: freedesktop.org.xml.in:4243
 msgid "MPEG-4 audio book"
-msgstr "Libre àudio MPEG-4"
+msgstr "libre àudio MPEG-4"
 
 #: freedesktop.org.xml.in:4252
 msgid "3GPP multimedia file"
-msgstr "Fichièr multimèdia 3GPP"
+msgstr "fichièr multimèdia 3GPP"
 
 #: freedesktop.org.xml.in:4275
 msgid "3GPP2 multimedia file"
-msgstr "Fichièr multimèdia 3GPP2"
+msgstr "fichièr multimèdia 3GPP2"
 
 #: freedesktop.org.xml.in:4288
 msgid "Amiga SoundTracker audio"
-msgstr "Àudio SoundTracker Amiga"
+msgstr "àudio SoundTracker Amiga"
 
 #: freedesktop.org.xml.in:4332
 msgid "MP2 audio"
-msgstr "Àudio MP2"
+msgstr "àudio MP2"
 
 #: freedesktop.org.xml.in:4337
 msgid "MP3 audio"
-msgstr "Àudio MP3"
+msgstr "àudio MP3"
 
 #: freedesktop.org.xml.in:4350
 msgid "MP3 audio (streamed)"
@@ -1800,31 +1808,31 @@ msgstr "Lista de lectura de flux HTTP Live"
 
 #: freedesktop.org.xml.in:4377
 msgid "Microsoft ASX playlist"
-msgstr "Lista de lectura Microsoft ASX"
+msgstr "lista de lectura Microsoft ASX"
 
 #: freedesktop.org.xml.in:4394
 msgid "PSF audio"
-msgstr "Àudio PSF"
+msgstr "àudio PSF"
 
 #: freedesktop.org.xml.in:4403
 msgid "MiniPSF audio"
-msgstr "Àudio MiniPSF"
+msgstr "àudio MiniPSF"
 
 #: freedesktop.org.xml.in:4410
 msgid "PSFlib audio library"
-msgstr "Bibliotèca àudio PSFlib"
+msgstr "bibliotèca àudio PSFlib"
 
 #: freedesktop.org.xml.in:4417
 msgid "Windows Media audio"
-msgstr "Àudio Windows Media"
+msgstr "àudio Windows Media"
 
 #: freedesktop.org.xml.in:4423
 msgid "Musepack audio"
-msgstr "Àudio Musepack"
+msgstr "àudio Musepack"
 
 #: freedesktop.org.xml.in:4432
 msgid "RealAudio document"
-msgstr "Document RealAudio"
+msgstr "document RealAudio"
 
 #: freedesktop.org.xml.in:4439
 msgid "RealMedia playlist"
@@ -1832,19 +1840,19 @@ msgstr "lista de lectura RealMedia"
 
 #: freedesktop.org.xml.in:4443
 msgid "RealVideo document"
-msgstr "Document RealVideo"
+msgstr "document RealVideo"
 
 #: freedesktop.org.xml.in:4449
 msgid "RealMedia document"
-msgstr "Document RealMedia"
+msgstr "document RealMedia"
 
 #: freedesktop.org.xml.in:4463
 msgid "RealPix document"
-msgstr "Document RealPix"
+msgstr "document RealPix"
 
 #: freedesktop.org.xml.in:4467
 msgid "RealText document"
-msgstr "Document RealText"
+msgstr "document RealText"
 
 #: freedesktop.org.xml.in:4471
 msgid "RIFF audio"
@@ -1852,27 +1860,27 @@ msgstr "Àudio RIFF"
 
 #: freedesktop.org.xml.in:4474
 msgid "RIFF container"
-msgstr "Contenidor RIFF"
+msgstr "contenidor RIFF"
 
 #: freedesktop.org.xml.in:4481
 msgid "Scream Tracker 3 audio"
-msgstr "Àudio Scream Tracker 3"
+msgstr "àudio Scream Tracker 3"
 
 #: freedesktop.org.xml.in:4488
 msgid "MP3 ShoutCast playlist"
-msgstr "Lista de lectura MP3 ShoutCast"
+msgstr "lista de lectura MP3 ShoutCast"
 
 #: freedesktop.org.xml.in:4499
 msgid "Scream Tracker audio"
-msgstr "Àudio Scream Tracker"
+msgstr "àudio Scream Tracker"
 
 #: freedesktop.org.xml.in:4508
 msgid "VOC audio"
-msgstr "Àudio VOC"
+msgstr "àudio VOC"
 
 #: freedesktop.org.xml.in:4512
 msgid "WAV audio"
-msgstr "Àudio WAV"
+msgstr "àudio WAV"
 
 #: freedesktop.org.xml.in:4522
 msgid "Scream Tracker instrument"
@@ -1880,19 +1888,19 @@ msgstr "Instrument Scream Tracker"
 
 #: freedesktop.org.xml.in:4529
 msgid "FastTracker II audio"
-msgstr "Àudio FastTracker II"
+msgstr "àudio FastTracker II"
 
 #: freedesktop.org.xml.in:4536
 msgid "TrueAudio audio"
-msgstr "Àudio TrueAudio"
+msgstr "àudio TrueAudio"
 
 #: freedesktop.org.xml.in:4544
 msgid "Windows BMP image"
-msgstr "Imatge Windows BMP"
+msgstr "imatge Windows BMP"
 
 #: freedesktop.org.xml.in:4559
 msgid "WBMP image"
-msgstr "Imatge WBMP"
+msgstr "imatge WBMP"
 
 #: freedesktop.org.xml.in:4565
 msgid "CGM image"
@@ -1904,7 +1912,7 @@ msgstr "imatge fax CCITT G3"
 
 #: freedesktop.org.xml.in:4576
 msgid "GIF image"
-msgstr "Imatge GIF"
+msgstr "imatge GIF"
 
 #: freedesktop.org.xml.in:4583
 msgid "HEIF image"
@@ -1912,11 +1920,11 @@ msgstr "imatge HEIF"
 
 #: freedesktop.org.xml.in:4593
 msgid "IEF image"
-msgstr "Imatge IEF"
+msgstr "imatge IEF"
 
 #: freedesktop.org.xml.in:4597
 msgid "JPEG image"
-msgstr "Imatge JPEG"
+msgstr "imatge JPEG"
 
 #: freedesktop.org.xml.in:4608
 msgid "MJPEG video stream"
@@ -1952,19 +1960,19 @@ msgstr "Surfàcia DirectDraw"
 
 #: freedesktop.org.xml.in:4687
 msgid "X11 cursor"
-msgstr "Cursor X11"
+msgstr "cursor X11"
 
 #: freedesktop.org.xml.in:4693
 msgid "EXR image"
-msgstr "Imatge EXR"
+msgstr "imatge EXR"
 
 #: freedesktop.org.xml.in:4700
 msgid "Macintosh Quickdraw/PICT drawing"
-msgstr "Dessenh Macintosh Quickdraw/PICT"
+msgstr "dessenh Macintosh Quickdraw/PICT"
 
 #: freedesktop.org.xml.in:4725
 msgid "UFRaw ID image"
-msgstr "Imatge ID UFRaw"
+msgstr "imatge ID UFRaw"
 
 #: freedesktop.org.xml.in:4733
 msgid "digital raw image"
@@ -1972,71 +1980,71 @@ msgstr "Imatge brut numeric"
 
 #: freedesktop.org.xml.in:4736
 msgid "Adobe DNG negative"
-msgstr "Negatiu DNG Adobe"
+msgstr "négatif DNG Adobe"
 
 #: freedesktop.org.xml.in:4746
 msgid "Canon CRW raw image"
-msgstr "Imatge brut CRW Canon"
+msgstr "imatge brut CRW Canon"
 
 #: freedesktop.org.xml.in:4757
 msgid "Canon CR2 raw image"
-msgstr "Imatge brut CR2 Canon"
+msgstr "imatge brut CR2 Canon"
 
 #: freedesktop.org.xml.in:4765
 msgid "Fuji RAF raw image"
-msgstr "Imatge brut RAF Fuji"
+msgstr "imatge brut RAF Fuji"
 
 #: freedesktop.org.xml.in:4775
 msgid "Kodak DCR raw image"
-msgstr "Imatge brut DCR Kodak"
+msgstr "imatge brut DCR Kodak"
 
 #: freedesktop.org.xml.in:4783
 msgid "Kodak K25 raw image"
-msgstr "Imatge brut K25 Kodak"
+msgstr "imatge brut K25 Kodak"
 
 #: freedesktop.org.xml.in:4791
 msgid "Kodak KDC raw image"
-msgstr "Imatge brut KDC Kodak"
+msgstr "imatge brut KDC Kodak"
 
 #: freedesktop.org.xml.in:4802
 msgid "Minolta MRW raw image"
-msgstr "Imatge brut MRW Minolta"
+msgstr "imatge brut MRW Minolta"
 
 #: freedesktop.org.xml.in:4812
 msgid "Nikon NEF raw image"
-msgstr "Imatge brut NEF Nikon"
+msgstr "imatge brut NEF Nikon"
 
 #: freedesktop.org.xml.in:4820
 msgid "Olympus ORF raw image"
-msgstr "Imatge brut ORF Olympus"
+msgstr "imatge brut ORF Olympus"
 
 #: freedesktop.org.xml.in:4835 freedesktop.org.xml.in:4845
 msgid "Panasonic raw image"
-msgstr "Imatge brut Panasonic"
+msgstr "imatge brut Panasonic"
 
 #: freedesktop.org.xml.in:4855
 msgid "Pentax PEF raw image"
-msgstr "Imatge brut PEF Pentax"
+msgstr "imatge brut PEF Pentax"
 
 #: freedesktop.org.xml.in:4863
 msgid "Sigma X3F raw image"
-msgstr "Imatge brut X3F Sigma"
+msgstr "imatge brut X3F Sigma"
 
 #: freedesktop.org.xml.in:4877
 msgid "Sony SRF raw image"
-msgstr "Imatge brut SRF Sony"
+msgstr "imatge brut SRF Sony"
 
 #: freedesktop.org.xml.in:4885
 msgid "Sony SR2 raw image"
-msgstr "Imatge brut SR2 Sony"
+msgstr "imatge brut SR2 Sony"
 
 #: freedesktop.org.xml.in:4893
 msgid "Sony ARW raw image"
-msgstr "Imatge brut ARW Sony"
+msgstr "imatge brut ARW Sony"
 
 #: freedesktop.org.xml.in:4901
 msgid "PNG image"
-msgstr "Imatge PNG"
+msgstr "imatge PNG"
 
 #: freedesktop.org.xml.in:4908
 msgid "RLE bitmap image"
@@ -2044,7 +2052,7 @@ msgstr "imatge bitmap RLE"
 
 #: freedesktop.org.xml.in:4914
 msgid "SVG image"
-msgstr "Imatge SVG"
+msgstr "imatge SVG"
 
 #: freedesktop.org.xml.in:4926
 msgid "compressed SVG image"
@@ -2052,19 +2060,19 @@ msgstr "Imatge SVG compressat"
 
 #: freedesktop.org.xml.in:4933
 msgid "TIFF image"
-msgstr "Imatge TIFF"
+msgstr "imatge TIFF"
 
 #: freedesktop.org.xml.in:4944
 msgid "Multi-page TIFF image"
-msgstr "Imatge TIFF multipagina"
+msgstr "imatge TIFF multipagina"
 
 #: freedesktop.org.xml.in:4950
 msgid "AutoCAD image"
-msgstr "Imatge AutoCAD"
+msgstr "imatge AutoCAD"
 
 #: freedesktop.org.xml.in:4954
 msgid "DXF vector image"
-msgstr "Imatge vectorial DXF"
+msgstr "imatge vectorial DXF"
 
 #: freedesktop.org.xml.in:4962
 msgid "MDI image"
@@ -2072,15 +2080,15 @@ msgstr "imatge MDI"
 
 #: freedesktop.org.xml.in:4971
 msgid "WebP image"
-msgstr "Imatge WebP"
+msgstr "imatge WebP"
 
 #: freedesktop.org.xml.in:4980
 msgid "3D Studio image"
-msgstr "Imatge 3D Studio"
+msgstr "imatge 3D Studio"
 
 #: freedesktop.org.xml.in:4984
 msgid "Applix Graphics image"
-msgstr "Imatge Applix Graphics"
+msgstr "imatge Applix Graphics"
 
 #: freedesktop.org.xml.in:4993
 msgid "EPS image (bzip-compressed)"
@@ -2088,7 +2096,7 @@ msgstr "Imatge EPS (compressat bzip)"
 
 #: freedesktop.org.xml.in:5000
 msgid "CMU raster image"
-msgstr "Imatge raster CMU"
+msgstr "imatge raster CMU"
 
 #: freedesktop.org.xml.in:5004
 msgid "compressed GIMP image"
@@ -2096,35 +2104,35 @@ msgstr "Imatge GIMP compressat"
 
 #: freedesktop.org.xml.in:5009
 msgid "DICOM image"
-msgstr "Imatge DICOM"
+msgstr "imatge DICOM"
 
 #: freedesktop.org.xml.in:5020
 msgid "DocBook document"
-msgstr "Document DocBook"
+msgstr "document DocBook"
 
 #: freedesktop.org.xml.in:5035
 msgid "DIB image"
-msgstr "Imatge DIB"
+msgstr "imatge DIB"
 
 #: freedesktop.org.xml.in:5043
 msgid "DjVu image"
-msgstr "Imatge DjVu"
+msgstr "imatge DjVu"
 
 #: freedesktop.org.xml.in:5058
 msgid "DjVu document"
-msgstr "Document DjVu"
+msgstr "document DjVu"
 
 #: freedesktop.org.xml.in:5073
 msgid "DPX image"
-msgstr "Imatge DPX"
+msgstr "imatge DPX"
 
 #: freedesktop.org.xml.in:5081
 msgid "EPS image"
-msgstr "Imatge EPS"
+msgstr "imatge EPS"
 
 #: freedesktop.org.xml.in:5099
 msgid "FITS document"
-msgstr "Document FITS"
+msgstr "document FITS"
 
 #: freedesktop.org.xml.in:5109
 msgid "FPX image"
@@ -2132,111 +2140,111 @@ msgstr "Imatge FPX"
 
 #: freedesktop.org.xml.in:5117
 msgid "EPS image (gzip-compressed)"
-msgstr "Imatge EPS (compressat gzip)"
+msgstr "imatge EPS (compressat amb gzip)"
 
 #: freedesktop.org.xml.in:5124
 msgid "Windows icon"
-msgstr "Icòna Windows"
+msgstr "icòna Windows"
 
 #: freedesktop.org.xml.in:5139
 msgid "MacOS X icon"
-msgstr "Icòna MacOS X"
+msgstr "icòna MacOS X"
 
 #: freedesktop.org.xml.in:5146
 msgid "ILBM image"
-msgstr "Imatge ILBM"
+msgstr "imatge ILBM"
 
 #: freedesktop.org.xml.in:5160
 msgid "JNG image"
-msgstr "Imatge JNG"
+msgstr "imatge JNG"
 
 #: freedesktop.org.xml.in:5166
 msgid "LightWave object"
-msgstr "Objècte LightWave"
+msgstr "objècte LightWave"
 
 #: freedesktop.org.xml.in:5171
 msgid "LightWave scene"
-msgstr "Scèna LightWave"
+msgstr "scèna LightWave"
 
 #: freedesktop.org.xml.in:5175
 msgid "MacPaint Bitmap image"
-msgstr "Imatge matricial MacPaint"
+msgstr "imatge matricial MacPaint"
 
 #: freedesktop.org.xml.in:5179
 msgid "Office drawing"
-msgstr "Dessenh Office"
+msgstr "dessenh Office"
 
 #: freedesktop.org.xml.in:5183
 msgid "NIFF image"
-msgstr "Imatge NIFF"
+msgstr "imatge NIFF"
 
 #: freedesktop.org.xml.in:5189
 msgid "PCX image"
-msgstr "Imatge PCX"
+msgstr "imatge PCX"
 
 #: freedesktop.org.xml.in:5204
 msgid "PCD image"
-msgstr "Imatge PCD"
+msgstr "imatge PCD"
 
 #: freedesktop.org.xml.in:5210
 msgid "PNM image"
-msgstr "Imatge PNM"
+msgstr "imatge PNM"
 
 #: freedesktop.org.xml.in:5214
 msgid "PBM image"
-msgstr "Imatge PBM"
+msgstr "imatge PBM"
 
 #: freedesktop.org.xml.in:5235
 msgid "PGM image"
-msgstr "Imatge PGM"
+msgstr "imatge PGM"
 
 #: freedesktop.org.xml.in:5256
 msgid "PPM image"
-msgstr "Imatge PPM"
+msgstr "imatge PPM"
 
 #: freedesktop.org.xml.in:5277
 msgid "Photoshop image"
-msgstr "Imatge Photoshop"
+msgstr "imatge Photoshop"
 
 #: freedesktop.org.xml.in:5290
 msgid "RGB image"
-msgstr "Imatge RGB"
+msgstr "imatge RGB"
 
 #: freedesktop.org.xml.in:5294
 msgid "SGI image"
-msgstr "Imatge SGI"
+msgstr "imatge SGI"
 
 #: freedesktop.org.xml.in:5298
 msgid "Sun raster image"
-msgstr "Imatge raster Sun"
+msgstr "imatge raster Sun"
 
 #: freedesktop.org.xml.in:5305
 msgid "TGA image"
-msgstr "Imatge TGA"
+msgstr "imatge TGA"
 
 #: freedesktop.org.xml.in:5331
 msgid "Windows cursor"
-msgstr "Cursor Windows"
+msgstr "cursor Windows"
 
 #: freedesktop.org.xml.in:5340
 msgid "Windows animated cursor"
-msgstr "Cursor animat Windows"
+msgstr "cursor animat Windows"
 
 #: freedesktop.org.xml.in:5349
 msgid "EMF image"
-msgstr "Imatge EMF"
+msgstr "imatge EMF"
 
 #: freedesktop.org.xml.in:5367
 msgid "WMF image"
-msgstr "Imatge WMF"
+msgstr "imatge WMF"
 
 #: freedesktop.org.xml.in:5391
 msgid "XBM image"
-msgstr "Imatge XBM"
+msgstr "imatge XBM"
 
 #: freedesktop.org.xml.in:5397
 msgid "GIMP image"
-msgstr "Imatge GIMP"
+msgstr "imatge GIMP"
 
 #: freedesktop.org.xml.in:5405
 msgid "GIMP brush"
@@ -2252,15 +2260,15 @@ msgstr "motiu GIMP"
 
 #: freedesktop.org.xml.in:5423
 msgid "XFig image"
-msgstr "Imatge XFig"
+msgstr "imatge XFig"
 
 #: freedesktop.org.xml.in:5430
 msgid "XPM image"
-msgstr "Imatge XPM"
+msgstr "imatge XPM"
 
 #: freedesktop.org.xml.in:5440
 msgid "X window image"
-msgstr "Imatge X Window"
+msgstr "imatge X window"
 
 #: freedesktop.org.xml.in:5444
 msgid "block device"
@@ -2304,7 +2312,7 @@ msgstr "Referéncia al fichièr distant"
 
 #: freedesktop.org.xml.in:5482
 msgid "Usenet news message"
-msgstr "Messatge de grop d'escambi Usenet"
+msgstr "messatge de grop d'escambi Usenet"
 
 #: freedesktop.org.xml.in:5492
 msgid "partial email message"
@@ -2316,7 +2324,7 @@ msgstr "Messatge de corrièr electronic"
 
 #: freedesktop.org.xml.in:5515
 msgid "GNU mail message"
-msgstr "Messatge de corrièl GNU"
+msgstr "messatge de corrièr electronic GNU"
 
 #: freedesktop.org.xml.in:5520
 msgid "IGES document"
@@ -2324,7 +2332,7 @@ msgstr "document IGES"
 
 #: freedesktop.org.xml.in:5533
 msgid "VRML document"
-msgstr "Document VRML"
+msgstr "document VRML"
 
 #: freedesktop.org.xml.in:5546
 msgid "message in several formats"
@@ -2332,7 +2340,7 @@ msgstr "Messatge en formats divèrses"
 
 #: freedesktop.org.xml.in:5549
 msgid "Macintosh AppleDouble-encoded file"
-msgstr "Fichièr encodat Macintosh AppleDouble"
+msgstr "fichièr encodat Macintosh AppleDouble"
 
 #: freedesktop.org.xml.in:5552
 msgid "message digest"
@@ -2364,11 +2372,11 @@ msgstr "Flux de donadas (emés pel servidor)"
 
 #: freedesktop.org.xml.in:5573
 msgid "VCS/ICS calendar"
-msgstr "Calendièr VCS/ICS"
+msgstr "calendièr VCS/ICS"
 
 #: freedesktop.org.xml.in:5587
 msgid "CSS stylesheet"
-msgstr "Fuèlh d'estil CSS"
+msgstr "fuèlh d'estil CSS"
 
 #: freedesktop.org.xml.in:5594
 msgid "electronic business card"
@@ -2376,27 +2384,27 @@ msgstr "Carta de visita electronica"
 
 #: freedesktop.org.xml.in:5608
 msgid "Turtle document"
-msgstr "Document Turtle"
+msgstr "document Turtle"
 
 #: freedesktop.org.xml.in:5613
 msgid "txt2tags document"
-msgstr "Document txt2tags"
+msgstr "document txt2tags"
 
 #: freedesktop.org.xml.in:5622
 msgid "Verilog source code"
-msgstr "Còdi font Verilog"
+msgstr "còdi font Verilog"
 
 #: freedesktop.org.xml.in:5627
 msgid "SystemVerilog header"
-msgstr "Entèsta SystemVerilog"
+msgstr "entèsta SystemVerilog"
 
 #: freedesktop.org.xml.in:5632
 msgid "SystemVerilog source code"
-msgstr "Còdi font SystemVerilog"
+msgstr "còdi font SystemVerilog"
 
 #: freedesktop.org.xml.in:5637
 msgid "VHDL source code"
-msgstr "CòdI font VHDL"
+msgstr "còdi font VHDL"
 
 #: freedesktop.org.xml.in:5645
 msgid "enriched text document"
@@ -2412,15 +2420,15 @@ msgstr "Document tèxte brut"
 
 #: freedesktop.org.xml.in:5663
 msgid "RDF file"
-msgstr "Fichièr RDF"
+msgstr "fichièr RDF"
 
 #: freedesktop.org.xml.in:5674
 msgid "reStructuredText document"
-msgstr "document ReStructuredText"
+msgstr "document reStructuredText"
 
 #: freedesktop.org.xml.in:5679
 msgid "OWL XML file"
-msgstr "Fichièr OWL XML"
+msgstr "fichièr OWL XML"
 
 #: freedesktop.org.xml.in:5690
 msgid "email headers"
@@ -2432,19 +2440,19 @@ msgstr "Document « rich text »"
 
 #: freedesktop.org.xml.in:5699
 msgid "RSS summary"
-msgstr "Resumit RSS"
+msgstr "resumit RSS"
 
 #: freedesktop.org.xml.in:5712
 msgid "Atom syndication feed"
-msgstr "Fial de sindicacion Atom"
+msgstr "fial de sindicacion Atom"
 
 #: freedesktop.org.xml.in:5722
 msgid "OPML syndication feed"
-msgstr "Fial de sindicacion OPML"
+msgstr "fial de sindicacion OPML"
 
 #: freedesktop.org.xml.in:5732
 msgid "SGML document"
-msgstr "Document SGML"
+msgstr "document SGML"
 
 #: freedesktop.org.xml.in:5740
 msgid "spreadsheet interchange document"
@@ -2452,23 +2460,23 @@ msgstr "Document d'escambi de fuèlhs de calcul"
 
 #: freedesktop.org.xml.in:5749
 msgid "TSV document"
-msgstr "Document TSV"
+msgstr "document TSV"
 
 #: freedesktop.org.xml.in:5756
 msgid "Graphviz DOT graph"
-msgstr "Graf Graphviz DOT"
+msgstr "graf Graphviz DOT"
 
 #: freedesktop.org.xml.in:5768
 msgid "JAD document"
-msgstr "Document JAD"
+msgstr "document JAD"
 
 #: freedesktop.org.xml.in:5777
 msgid "WML document"
-msgstr "Document WML"
+msgstr "document WML"
 
 #: freedesktop.org.xml.in:5784
 msgid "WMLScript program"
-msgstr "Programa WMLEscript"
+msgstr "programa WMLScript"
 
 #: freedesktop.org.xml.in:5788
 msgid "WarpScript source code"
@@ -2476,11 +2484,11 @@ msgstr "còdi font WarpScript"
 
 #: freedesktop.org.xml.in:5793
 msgid "ACE archive"
-msgstr "Archiu ACE"
+msgstr "archiu ACE"
 
 #: freedesktop.org.xml.in:5801
 msgid "Ada source code"
-msgstr "CòdI font Ada"
+msgstr "còdi font Ada"
 
 #: freedesktop.org.xml.in:5807
 msgid "author list"
@@ -2488,31 +2496,31 @@ msgstr "Lista d'autors"
 
 #: freedesktop.org.xml.in:5812
 msgid "BibTeX document"
-msgstr "Document BibTeX"
+msgstr "document BibTeX"
 
 #: freedesktop.org.xml.in:5820
 msgid "C++ header"
-msgstr "Entèsta C++"
+msgstr "entèsta C++"
 
 #: freedesktop.org.xml.in:5829
 msgid "C++ source code"
-msgstr "Còdi font C++"
+msgstr "còdi font C++"
 
 #: freedesktop.org.xml.in:5838
 msgid "ChangeLog document"
-msgstr "Document ChangeLog"
+msgstr "document ChangeLog"
 
 #: freedesktop.org.xml.in:5843
 msgid "C header"
-msgstr "Entèsta C"
+msgstr "entèsta C"
 
 #: freedesktop.org.xml.in:5848
 msgid "CMake source code"
-msgstr "CòdI font CMake"
+msgstr "còdi font CMake"
 
 #: freedesktop.org.xml.in:5854
 msgid "CSV document"
-msgstr "Document CSV"
+msgstr "document CSV"
 
 #: freedesktop.org.xml.in:5863
 msgid "CSV Schema document"
@@ -2528,55 +2536,55 @@ msgstr "mercejaments"
 
 #: freedesktop.org.xml.in:5880
 msgid "C source code"
-msgstr "Còdi font C"
+msgstr "còdi font C"
 
 #: freedesktop.org.xml.in:5891
 msgid "C# source code"
-msgstr "Còdi font C#"
+msgstr "còdi font C#"
 
 #: freedesktop.org.xml.in:5896
 msgid "Vala source code"
-msgstr "Còdi font Vala"
+msgstr "còdi font Vala"
 
 #: freedesktop.org.xml.in:5902
 msgid "OOC source code"
-msgstr "Còdi font OOC"
+msgstr "còdi font OOC"
 
 #: freedesktop.org.xml.in:5909
 msgid "DCL script"
-msgstr "Escript DCL"
+msgstr "escript DCL"
 
 #: freedesktop.org.xml.in:5916
 msgid "DSSSL document"
-msgstr "Document DSSSL"
+msgstr "document DSSSL"
 
 #: freedesktop.org.xml.in:5923
 msgid "D source code"
-msgstr "Còdi font D"
+msgstr "còdi font D"
 
 #: freedesktop.org.xml.in:5929
 msgid "DTD file"
-msgstr "Fichièr DTD"
+msgstr "fichièr DTD"
 
 #: freedesktop.org.xml.in:5938
 msgid "Eiffel source code"
-msgstr "Còdi font Eiffel"
+msgstr "còdi font Eiffel"
 
 #: freedesktop.org.xml.in:5944
 msgid "Emacs Lisp source code"
-msgstr "Còdi font Emacs Lisp"
+msgstr "còdi font Emacs Lisp"
 
 #: freedesktop.org.xml.in:5953
 msgid "Erlang source code"
-msgstr "Còdi font Erlang"
+msgstr "còdi font Erlang"
 
 #: freedesktop.org.xml.in:5958
 msgid "Fortran source code"
-msgstr "Còdi font Fortran"
+msgstr "còdi font Fortran"
 
 #: freedesktop.org.xml.in:5966
 msgid "Genie source code"
-msgstr "Còdi font Genie"
+msgstr "còdi font Genie"
 
 #: freedesktop.org.xml.in:5972
 msgid "translation file"
@@ -2592,7 +2600,7 @@ msgstr "document Gherkin"
 
 #: freedesktop.org.xml.in:5993
 msgid "HTML document"
-msgstr "Document HTML"
+msgstr "document HTML"
 
 #: freedesktop.org.xml.in:6020
 msgid "Web application cache file"
@@ -2604,11 +2612,11 @@ msgstr "acorchi Google Video Pointer"
 
 #: freedesktop.org.xml.in:6042
 msgid "Haskell source code"
-msgstr "Còdi font Haskell"
+msgstr "còdi font Haskell"
 
 #: freedesktop.org.xml.in:6047
 msgid "IDL document"
-msgstr "Document IDL"
+msgstr "document IDL"
 
 #: freedesktop.org.xml.in:6054
 msgid "installation instructions"
@@ -2616,19 +2624,19 @@ msgstr "Instructions d'installacion"
 
 #: freedesktop.org.xml.in:6059
 msgid "Java source code"
-msgstr "Còdi font Java"
+msgstr "còdi font Java"
 
 #: freedesktop.org.xml.in:6064
 msgid "LDIF address book"
-msgstr "Quasernet d'adreças LDIF"
+msgstr "quasernet d'adreças LDIF"
 
 #: freedesktop.org.xml.in:6075
 msgid "Lilypond music sheet"
-msgstr "Particion musicala Lilypond"
+msgstr "particion musicala Lilypond"
 
 #: freedesktop.org.xml.in:6080
 msgid "LHS source code"
-msgstr "Còdi font LHS"
+msgstr "còdi font LHS"
 
 #: freedesktop.org.xml.in:6087
 msgid "application log"
@@ -2640,15 +2648,15 @@ msgstr "fichièr de construccion Makefile"
 
 #: freedesktop.org.xml.in:6105
 msgid "Markdown document"
-msgstr "Document Markdown"
+msgstr "document Markdown"
 
 #: freedesktop.org.xml.in:6113
 msgid "Qt MOC file"
-msgstr "Fichièr Qt MOC"
+msgstr "fichièr Qt MOC"
 
 #: freedesktop.org.xml.in:6120
 msgid "Windows Registry extract"
-msgstr "Extrait de registre Windows"
+msgstr "extrait de registre Windows"
 
 #: freedesktop.org.xml.in:6130
 msgid "MOF file"
@@ -2660,11 +2668,11 @@ msgstr "document de composicion musicala Mup"
 
 #: freedesktop.org.xml.in:6146
 msgid "Objective-C source code"
-msgstr "Còdi font Objective-C"
+msgstr "còdi font Objective-C"
 
 #: freedesktop.org.xml.in:6154
 msgid "OCaml source code"
-msgstr "Còdi font OCaml"
+msgstr "còdi font OCaml"
 
 #: freedesktop.org.xml.in:6159
 msgid "OpenCL source code"
@@ -2676,15 +2684,15 @@ msgstr "fichièr MATLAB"
 
 #: freedesktop.org.xml.in:6181
 msgid "Meson source code"
-msgstr "Còdi font Meson"
+msgstr "còdi font Meson"
 
 #: freedesktop.org.xml.in:6187
 msgid "Modelica model"
-msgstr "Modèl Modelica"
+msgstr "modèl Modelica"
 
 #: freedesktop.org.xml.in:6207
 msgid "Pascal source code"
-msgstr "Còdi font Pascal"
+msgstr "còdi font Pascal"
 
 #: freedesktop.org.xml.in:6213
 msgid "differences between files"
@@ -2692,47 +2700,47 @@ msgstr "diferéncias entre fichièrs"
 
 #: freedesktop.org.xml.in:6232
 msgid "Go source code"
-msgstr "Còdi font Go"
+msgstr "còdi font Go"
 
 #: freedesktop.org.xml.in:6237
 msgid "SCons configuration file"
-msgstr "Fichièr de configuracion SCons"
+msgstr "fichièr de configuracion SCons"
 
 #: freedesktop.org.xml.in:6244
 msgid "Python 3 script"
-msgstr "script Python 3"
+msgstr "escript Python 3"
 
 #: freedesktop.org.xml.in:6263
 msgid "Python script"
-msgstr "Escript Python"
+msgstr "escript Python"
 
 #: freedesktop.org.xml.in:6283
 msgid "Lua script"
-msgstr "Escript Lua"
+msgstr "escript Lua"
 
 #: freedesktop.org.xml.in:6295
 msgid "README document"
-msgstr "Document LEGISSETZME"
+msgstr "document LISEZ-MOI"
 
 #: freedesktop.org.xml.in:6300
 msgid "NFO document"
-msgstr "Document NFO"
+msgstr "document NFO"
 
 #: freedesktop.org.xml.in:6305
 msgid "RPM spec file"
-msgstr "Fichièr d'especificacion RPM"
+msgstr "fichièr d'especificacion RPM"
 
 #: freedesktop.org.xml.in:6316
 msgid "Sass CSS pre-processor file"
-msgstr "Fichièr de preprocessor Sass CSS"
+msgstr "fichièr de preprocessor Sass CSS"
 
 #: freedesktop.org.xml.in:6324
 msgid "Scala source code"
-msgstr "Còdi font Scala"
+msgstr "còdi font Scala"
 
 #: freedesktop.org.xml.in:6329
 msgid "Scheme source code"
-msgstr "Còdi font Scheme"
+msgstr "còdi font Scheme"
 
 #: freedesktop.org.xml.in:6335
 msgid "SCSS pre-processor file"
@@ -2740,35 +2748,35 @@ msgstr "fichièr de preprocessor SCSS"
 
 #: freedesktop.org.xml.in:6343
 msgid "Setext document"
-msgstr "Document Setext"
+msgstr "document Setext"
 
 #: freedesktop.org.xml.in:6348
 msgid "SQL code"
-msgstr "Còdi SQL"
+msgstr "còdi SQL"
 
 #: freedesktop.org.xml.in:6354
 msgid "Tcl script"
-msgstr "Escript Tcl"
+msgstr "escript Tcl"
 
 #: freedesktop.org.xml.in:6360
 msgid "TeX document"
-msgstr "Document TeX"
+msgstr "document TeX"
 
 #: freedesktop.org.xml.in:6378
 msgid "TeXInfo document"
-msgstr "Document TeXInfo"
+msgstr "document TeXInfo"
 
 #: freedesktop.org.xml.in:6384
 msgid "Troff ME input document"
-msgstr "Document d'entrada Troff ME"
+msgstr "document d'entrada Troff ME"
 
 #: freedesktop.org.xml.in:6389
 msgid "Troff MM input document"
-msgstr "Document d'entrada Troff MM"
+msgstr "document d'entrada Troff MM"
 
 #: freedesktop.org.xml.in:6394
 msgid "Troff MS input document"
-msgstr "Document d'entrada Troff MS"
+msgstr "document d'entrada Troff MS"
 
 #: freedesktop.org.xml.in:6399
 msgid "Twig template"
@@ -2776,7 +2784,7 @@ msgstr "modèl Twig"
 
 #: freedesktop.org.xml.in:6405
 msgid "X-Motif UIL table"
-msgstr "Taula X-Motif UIL"
+msgstr "taula X-Motif UIL"
 
 #: freedesktop.org.xml.in:6410
 msgid "resource location"
@@ -2784,15 +2792,15 @@ msgstr "Localizacion de ressorsa"
 
 #: freedesktop.org.xml.in:6415
 msgid "uuencoded file"
-msgstr "Fichièr uuencodat"
+msgstr "fichièr uuencodat"
 
 #: freedesktop.org.xml.in:6424
 msgid "XMI file"
-msgstr "Fichièr XMI"
+msgstr "fichièr XMI"
 
 #: freedesktop.org.xml.in:6433
 msgid "XSL FO file"
-msgstr "Fichièr XSL FO"
+msgstr "fichièr XSL FO"
 
 #: freedesktop.org.xml.in:6442
 msgid "iptables configuration file"
@@ -2808,7 +2816,7 @@ msgstr "fichièr d’unitat systemd"
 
 #: freedesktop.org.xml.in:6520
 msgid "XSLT stylesheet"
-msgstr "Fuèlh d'estil XSLT"
+msgstr "fuèlh d'estil XSLT"
 
 #: freedesktop.org.xml.in:6533
 msgid "Maven description file"
@@ -2816,19 +2824,19 @@ msgstr "fichièr de descripcion Maven"
 
 #: freedesktop.org.xml.in:6540
 msgid "XMCD CD database"
-msgstr "Basa de donadas de CD XMCD"
+msgstr "banca de donadas de CD XMCD"
 
 #: freedesktop.org.xml.in:6547
 msgid "XML document"
-msgstr "Document XML"
+msgstr "document XML"
 
 #: freedesktop.org.xml.in:6563
 msgid "XML entities document"
-msgstr "Document d'entitats XML"
+msgstr "document d'entitats XML"
 
 #: freedesktop.org.xml.in:6572
 msgid "DV video"
-msgstr "Vidèo DV"
+msgstr "vidèo DV"
 
 #: freedesktop.org.xml.in:6581
 msgid "ISI video"
@@ -2836,11 +2844,11 @@ msgstr "Vidèo ISI"
 
 #: freedesktop.org.xml.in:6584
 msgid "MPEG-2 transport stream"
-msgstr "Flux de transpòrt MPEG-2"
+msgstr "flux de transpòrt MPEG-2"
 
 #: freedesktop.org.xml.in:6619
 msgid "MPEG video"
-msgstr "Vidèo MPEG"
+msgstr "vidèo MPEG"
 
 #: freedesktop.org.xml.in:6639
 msgid "MPEG video (streamed)"
@@ -2848,11 +2856,11 @@ msgstr "Vidèo MPEG (flux)"
 
 #: freedesktop.org.xml.in:6650
 msgid "QuickTime video"
-msgstr "Vidèo QuickTime"
+msgstr "vidèo QuickTime"
 
 #: freedesktop.org.xml.in:6663
 msgid "QuickTime image"
-msgstr "Imatge QuickTime"
+msgstr "imatge QuickTime"
 
 #: freedesktop.org.xml.in:6671
 msgid "Khronos texture image"
@@ -2860,7 +2868,7 @@ msgstr "imatge de textura Khronos"
 
 #: freedesktop.org.xml.in:6682
 msgid "Vivo video"
-msgstr "Vidèo Vivo"
+msgstr "vidèo Vivo"
 
 #: freedesktop.org.xml.in:6688
 msgid "Wavelet video"
@@ -2868,11 +2876,11 @@ msgstr "Vidèo Wavelet"
 
 #: freedesktop.org.xml.in:6691
 msgid "ANIM animation"
-msgstr "Animacion ANIM"
+msgstr "animacion ANIM"
 
 #: freedesktop.org.xml.in:6695
 msgid "FLIC animation"
-msgstr "Animacion FLIC"
+msgstr "animacion FLIC"
 
 #: freedesktop.org.xml.in:6706
 msgid "Haansoft Hangul document"
@@ -2884,103 +2892,103 @@ msgstr "Modèl de document Haansoft Hangul"
 
 #: freedesktop.org.xml.in:6721
 msgid "MNG animation"
-msgstr "Animacion MNG"
+msgstr "animacion MNG"
 
 #: freedesktop.org.xml.in:6730
 msgid "ASF video"
-msgstr "Vidèo ASF"
+msgstr "vidèo ASF"
 
 #: freedesktop.org.xml.in:6743
 msgid "Windows Media Station file"
-msgstr "Fichièr Windows Media Station"
+msgstr "fichièr Windows Media Station"
 
 #: freedesktop.org.xml.in:6752
 msgid "Windows Media video"
-msgstr "Vidèo Windows Media"
+msgstr "vidèo Windows Media"
 
 #: freedesktop.org.xml.in:6757
 msgid "AVI video"
-msgstr "Vidèo AVI"
+msgstr "vidèo AVI"
 
 #: freedesktop.org.xml.in:6778
 msgid "NullSoft video"
-msgstr "Vidèo NullSoft"
+msgstr "vidèo NullSoft"
 
 #: freedesktop.org.xml.in:6785
 msgid "SDP multicast stream file"
-msgstr "Fichièr de flux multidifusion SDP"
+msgstr "fichièr de flux multidifusion SDP"
 
 #: freedesktop.org.xml.in:6800
 msgid "SGI video"
-msgstr "Vidèo SGI"
+msgstr "vidèo SGI"
 
 #: freedesktop.org.xml.in:6807
 msgid "eMusic download package"
-msgstr "Paquet de telecargament eMusic"
+msgstr "paquet de telecargament eMusic"
 
 #: freedesktop.org.xml.in:6815
 msgid "KML geographic data"
-msgstr "Donadas geograficas KML"
+msgstr "donadas geograficas KML"
 
 #: freedesktop.org.xml.in:6823
 msgid "KML geographic compressed data"
-msgstr "Donadas geograficas KML compressats"
+msgstr "donadas geograficas KML compressadas"
 
 #: freedesktop.org.xml.in:6830
 msgid "GeoJSON geospatial data"
-msgstr "donadas geoespaciala GeoJSON"
+msgstr "donadas geoespacialas GeoJSON"
 
 #: freedesktop.org.xml.in:6837
 msgid "GPX geographic data"
-msgstr "Donadas geograficas GPX"
+msgstr "donadas geograficas GPX"
 
 #: freedesktop.org.xml.in:6849
 msgid "Citrix ICA settings file"
-msgstr "Fichièr de paramètres ICA Citrix"
+msgstr "fichièr de paramètres ICA Citrix"
 
 #: freedesktop.org.xml.in:6857
 msgid "XUL interface document"
-msgstr "Document d'interfàcia XUL"
+msgstr "document d'interfàcia XUL"
 
 #: freedesktop.org.xml.in:6866
 msgid "XPInstall installer module"
-msgstr "Modul d'installacion XPInstall"
+msgstr "modul d'installacion XPInstall"
 
 #: freedesktop.org.xml.in:6871
 msgid "Word 2007 document"
-msgstr "Document Word 2007"
+msgstr "document Word 2007"
 
 #: freedesktop.org.xml.in:6877
 msgid "Word 2007 document template"
-msgstr "Modèl de document Word 2007"
+msgstr "modèl de document Word 2007"
 
 #: freedesktop.org.xml.in:6883
 msgid "PowerPoint 2007 presentation"
-msgstr "Presentacion PowerPoint 2007"
+msgstr "presentacion PowerPoint 2007"
 
 #: freedesktop.org.xml.in:6889
 msgid "PowerPoint 2007 slide"
-msgstr "Diapositiva PowerPoint 2007"
+msgstr "diapositive PowerPoint 2007"
 
 #: freedesktop.org.xml.in:6895
 msgid "PowerPoint 2007 show"
-msgstr "Diaporama PowerPoint 2007"
+msgstr "diaporama PowerPoint 2007"
 
 #: freedesktop.org.xml.in:6901
 msgid "PowerPoint 2007 presentation template"
-msgstr "Modèl de presentacion PowerPoint 2007"
+msgstr "modèl de presentacion PowerPoint 2007"
 
 #: freedesktop.org.xml.in:6907
 msgid "Excel 2007 spreadsheet"
-msgstr "Fuèlh de calcul Excel 2007"
+msgstr "fuèlh de calcul Excel 2007"
 
 #: freedesktop.org.xml.in:6913
 msgid "Excel 2007 spreadsheet template"
-msgstr "Modèl de fuèlh de calcul Excel 2007"
+msgstr "modèl de fuèlh de calcul Excel 2007"
 
 #: freedesktop.org.xml.in:6919
 msgid "T602 document"
-msgstr "Document T602"
+msgstr "document T602"
 
 #: freedesktop.org.xml.in:6929
 msgid "Cisco VPN settings"
@@ -2988,19 +2996,19 @@ msgstr "paramètres VPN Cisco"
 
 #: freedesktop.org.xml.in:6939
 msgid "ICC profile"
-msgstr "Perfil ICC"
+msgstr "perfil ICC"
 
 #: freedesktop.org.xml.in:6947
 msgid "IT 8.7 color calibration file"
-msgstr "Fichièr de calibracion color IT 8.7"
+msgstr "fichièr de calibracion color IT 8.7"
 
 #: freedesktop.org.xml.in:6956
 msgid "CCMX color correction file"
-msgstr "Fichièr de correccion colorimetrica CCMX"
+msgstr "fichièr de correccion colorimetrica CCMX"
 
 #: freedesktop.org.xml.in:6965
 msgid "WinHelp help file"
-msgstr "Fichièr d'ajuda WinHelp"
+msgstr "fichièr d'ajuda WinHelp"
 
 #: freedesktop.org.xml.in:6973
 msgid "binary differences between files"
@@ -3023,7 +3031,7 @@ msgstr "CD vidèo"
 #. http://everything2.com/index.pl?node_id=1009222
 #: freedesktop.org.xml.in:7004
 msgid "Super Video CD"
-msgstr "Super CD Vidèo"
+msgstr "Super VCD"
 
 #. http://en.wikipedia.org/wiki/DVD-Video
 #: freedesktop.org.xml.in:7012
@@ -3064,13 +3072,13 @@ msgstr "DVD àudio"
 #. http://www.blu-raydisc.com/Section-13470/Section-13890/Index.html
 #: freedesktop.org.xml.in:7058
 msgid "Blu-ray video disc"
-msgstr "Disc vidèo Blu-Ray"
+msgstr "disc vidèo Blu-ray"
 
 #. http://en.wikipedia.org/wiki/HD_DVD
 #. http://www.dvdafteredit.com/wiki/The_HVDVD_TS_Folder
 #: freedesktop.org.xml.in:7068
 msgid "HD DVD video disc"
-msgstr "Disc vidèo HD DVD"
+msgstr "disc vidèo HD DVD"
 
 #. see fd.o hal spec
 #: freedesktop.org.xml.in:7078
@@ -3082,7 +3090,7 @@ msgstr "Lector de libres electronics"
 #. http://www.re.org/kristin/picturecd.html
 #: freedesktop.org.xml.in:7089
 msgid "Picture CD"
-msgstr "CD d'imatges"
+msgstr "CD Picture"
 
 #. see fd.o hal spec
 #: freedesktop.org.xml.in:7097
@@ -3104,21 +3112,21 @@ msgstr "logicial"
 #. http://bugzilla.gnome.org/show_bug.cgi?id=509823#c3
 #: freedesktop.org.xml.in:7119
 msgid "UNIX software"
-msgstr "Logicial UNIX"
+msgstr "logicial UNIX"
 
 #. http://standards.freedesktop.org/autostart-spec/autostart-spec-latest.html
 #. http://bugzilla.gnome.org/show_bug.cgi?id=509823#c3
 #: freedesktop.org.xml.in:7131
 msgid "Windows software"
-msgstr "Logicial Windows"
+msgstr "logicial Windows"
 
 #: freedesktop.org.xml.in:7140
 msgid "TriG RDF document"
-msgstr "Document RDF TriG"
+msgstr "document RDF TriG"
 
 #: freedesktop.org.xml.in:7149
 msgid "Apple Keynote 5 presentation"
-msgstr "Presentacion Apple Keynote 5"
+msgstr "presentacion Apple Keynote 5"
 
 #: freedesktop.org.xml.in:7162
 msgid "Adobe PageMaker document"
@@ -3163,3 +3171,1404 @@ msgstr "fichièr G-code"
 #: freedesktop.org.xml.in:7278
 msgid "Nintendo FDS disk image"
 msgstr "imatge disc Nintendo FDS"
+
+msgid "Atari 5200 ROM"
+msgstr "ROM Atari 5200"
+
+msgid "Electronic book document"
+msgstr "document libre electronic"
+
+msgid "Kindle book document"
+msgstr "document libre Kindle"
+
+msgid "Mailbox file"
+msgstr "fichièr Mailbox"
+
+msgid "Unknown"
+msgstr "Desconegut"
+
+msgid "PCLm document"
+msgstr "document PCLm"
+
+msgid "Detached OpenPGP signature"
+msgstr "signatura OpenPGP destacada"
+
+msgid "Detached S/MIME signature"
+msgstr "signatura S/MIME destacada"
+
+msgid "Certificate revocation list"
+msgstr "lista de revocacions de certificats"
+
+msgid "BuildStream element"
+msgstr "element BuildStream"
+
+msgid "SPDX SBOM document"
+msgstr "document SPDX SBOM"
+
+msgid "Audio CD track information"
+msgstr "informacions de pista de CD àudio"
+
+msgid "GeoPackage geospatial database"
+msgstr ""
+
+msgid "MBTiles tileset"
+msgstr ""
+
+msgid "Apple System Profiler"
+msgstr "profilador de sistèma Apple"
+
+msgid "Godot Engine project"
+msgstr "projècte Godot Engine"
+
+msgid "Godot Engine binary project"
+msgstr ""
+
+msgid "Godot Engine text project"
+msgstr ""
+
+msgid "Godot Engine resource"
+msgstr "ressorsa Godot Engine"
+
+msgid "Godot Engine binary resource"
+msgstr ""
+
+msgid "Godot Engine text resource"
+msgstr ""
+
+msgid "Godot Engine scene"
+msgstr "scèna Godot Engine"
+
+msgid "Godot Engine binary scene"
+msgstr ""
+
+msgid "Godot Engine text scene"
+msgstr ""
+
+msgid "Godot Engine shader"
+msgstr "nuançador Godot Engine"
+
+msgid "GDScript script"
+msgstr "escript GDScript"
+
+msgid "ITS translation file"
+msgstr "fichièr de traduccion ITS"
+
+msgid "TOML document"
+msgstr "document TOML"
+
+msgid "Corel Draw 14.0+ drawing"
+msgstr "dessenh Corel Draw 14.0+"
+
+msgid "PostScript printer description"
+msgstr "descripcion d’imprimenta PostScript"
+
+msgid "CycloneDX BOM document"
+msgstr "document CycloneDX BOM"
+
+msgid "SARIF report"
+msgstr "rapòrt SARIF"
+
+msgid "Berkeley DB file"
+msgstr "fichièr Berkeley DB"
+
+msgid "LMDB database"
+msgstr "basa de donadas LMDB"
+
+msgid "MaxMind DB database"
+msgstr "basa de donadas MaxMind DB"
+
+msgid "OpenXPS document"
+msgstr "document OpenXPS"
+
+msgid "OpenStreetMap geographic data"
+msgstr ""
+
+msgid "OpenStreetMap change data"
+msgstr ""
+
+msgid "JOSM session"
+msgstr "session JOSM"
+
+msgid "JOSM session archive"
+msgstr "archiu de session JOSM"
+
+msgid "JOSM WMS layer"
+msgstr "jaç JOSM WMS"
+
+msgid "Microsoft Outlook item"
+msgstr "element Microsoft Outlook"
+
+msgid "StarCalc 3-4 spreadsheet"
+msgstr "fuèlh de calcul StarCalc3-4"
+
+msgid "StarChart 3-4 chart"
+msgstr "grafic StarChart 3-4"
+
+msgid "StarDraw 4 drawing"
+msgstr "dessenh StarDraw 4"
+
+msgid "StarImpress 3-4 presentation"
+msgstr "presentacion StarImpress 3-4"
+
+msgid "StarMail 4 email"
+msgstr "corrièl StarMail 4"
+
+msgid "StarMath 3-4 formula"
+msgstr "formula StarMath 3-4"
+
+msgid "StarWriter 3-4 document"
+msgstr "document StarWriter 3-4"
+
+msgid "StarWriter 4 master document"
+msgstr "document mèstre StarWriter 4"
+
+msgid "StarCalc 5 spreadsheet"
+msgstr "fuèlh de calcul StarCalc 5"
+
+msgid "StarChart 5 chart"
+msgstr "grafic StarChart 5"
+
+msgid "StarDraw 5 drawing"
+msgstr "dessenh StarDraw 5"
+
+msgid "StarImpress 5 presentation"
+msgstr "presentacion StarImpress 5"
+
+msgid "StarImpress packed presentation"
+msgstr "presentacion StarImpress lèsta"
+
+msgid "StarMail 5 email"
+msgstr "corrièl StarMail 5"
+
+msgid "StarMath 5 formula"
+msgstr "formula StarMath 5"
+
+msgid "StarWriter 5 document"
+msgstr "document StarWriter 5"
+
+msgid "StarWriter 5 master document"
+msgstr "document mèstre StarWriter 5"
+
+msgid "OpenOffice.org 1.0 Calc spreadsheet"
+msgstr "fuèlh de calcul OpenOffice.org 1.0 Calc"
+
+msgid "OpenOffice.org 1.0 Calc template"
+msgstr "modèl OpenOffice.org 1.0 Calc"
+
+msgid "OpenOffice.org 1.0 Draw drawing"
+msgstr "dessenh OpenOffice.org 1.0 Draw"
+
+msgid "OpenOffice.org 1.0 Draw template"
+msgstr "modèl de dessenh OpenOffice.org 1.0 Draw"
+
+msgid "OpenOffice.org 1.0 Impress presentation"
+msgstr "presentacion OpenOffice.org 1.0 Impress"
+
+msgid "OpenOffice.org 1.0 Impress template"
+msgstr "modèl de presentacion OpenOffice.org 1.0"
+
+msgid "OpenOffice.org 1.0 Math formula"
+msgstr "formula OpenOffice.org 1.0 Math"
+
+msgid "OpenOffice.org 1.0 Writer document"
+msgstr "document OpenOffice.org 1.0 Writer"
+
+msgid "OpenOffice.org 1.0 Writer global document"
+msgstr "document global OpenOffice.org 1.0 Writer"
+
+msgid "OpenOffice.org 1.0 Writer template"
+msgstr "modèl OpenOffice.org 1.0 Writer"
+
+msgid "ODM template"
+msgstr "modèl ODM"
+
+msgid "Fidus Writer document"
+msgstr "document Fidus Writer"
+
+msgid "Fidus Writer book"
+msgstr "libre Fidus Writer"
+
+msgid "Fidus Writer document template"
+msgstr "modèl de document Fidus Writer"
+
+msgid "LibreOffice extension"
+msgstr "extension LibreOffice"
+
+msgid "Drawoble drawing"
+msgstr "dessenh Drawoble"
+
+msgid "Apache Parquet file"
+msgstr "fichièr Apache Parquet"
+
+msgid "Apache Arrow IPC file"
+msgstr "fichièr Apache Arrow IPC"
+
+msgid "Apache Arrow IPC stream"
+msgstr "flux Apache Arrow IPC"
+
+msgid "Android App Bundle"
+msgstr "paquet d’aplicacion Android"
+
+msgid "Alpine Package Keeper package"
+msgstr "paquet del gestionari de paquets d’Alpine"
+
+msgid "Network packet capture"
+msgstr "captura de paquet ret"
+
+msgid "PCAPNG packet capture"
+msgstr "captura paquet PCAPNG"
+
+msgid "SPSS output file"
+msgstr "fichièr de sortida SPSS"
+
+msgid "Protein Data Bank file"
+msgstr "fichièr de basa de donadas de proteïna"
+
+msgid "GFF3 genomic data"
+msgstr ""
+
+msgid "Electron Archive (ASAR)"
+msgstr "archiu Electron (ASAR)"
+
+#. Translators: "sed" is (more often than not) written in
+#. lowercase in English articles, even at the starts of sentences.
+#. Its GNU manpage is actually an exception. As a guideline, follow
+#. Wikipedia's usage for your language.
+msgid "sed script"
+msgstr "escript sed"
+
+msgid "GNU AWK script"
+msgstr "escript AWK GNU"
+
+msgid "New (BWK) AWK script"
+msgstr "escript AWK novèl (BWK)"
+
+msgid "BCPIO archive"
+msgstr "archiu BCPIO"
+
+msgid "Brotli archive"
+msgstr "archiu Brotli"
+
+msgid "Tar archive (brotli-compressed)"
+msgstr "archiu Tar (compressat amb brotli)"
+
+msgid "TeX DVI document (bzip2-compressed)"
+msgstr "document DVI TeX (compressat amb bzip2)"
+
+msgid "Bzip1 archive"
+msgstr "archiu Bzip1"
+
+msgid "Tar archive (bzip1-compressed)"
+msgstr "archiu Tar (compressat amb bzip1)"
+
+msgid "Bzip2 archive"
+msgstr "archiu Bzip2"
+
+msgid "Tar archive (bzip2-compressed)"
+msgstr "archiu Tar (compressat amb bzip2)"
+
+msgid "Bzip3 archive"
+msgstr "archiu Bzip3"
+
+msgid "Tar archive (bzip3-compressed)"
+msgstr "archiu Tar (compressat amb bzip3)"
+
+msgid "PDF document (bzip2-compressed)"
+msgstr "document PDF (compressat amb bzip2)"
+
+msgid "PostScript document (bzip2-compressed)"
+msgstr "document PostScript (compressat amb bzip2)"
+
+msgid "Comic book archive (rar container)"
+msgstr "archiu de benda dessenhada (contenedor rar)"
+
+msgid "Comic book archive (7z container)"
+msgstr "archiu de benda dessenhada (contenedor 7z)"
+
+msgid "Comic book archive (tar container)"
+msgstr "archiu de benda dessenhada (contenedor tar)"
+
+msgid "Comic book archive (zip container)"
+msgstr "archiu de benda dessenhada (contenedor zip)"
+
+msgid ""
+"Archive used for storing and transporting IPLD (InterPlanetary Linked Data)"
+msgstr ""
+"Archiu utilizada per l’emmagazinatge e transpòrt de IPLD (InterPlanetary "
+"Linked Data)"
+
+msgid "Rzip archive"
+msgstr "archiu Rzip"
+
+msgid "Tar archive (rzip-compressed)"
+msgstr "archiu Tar (compressat amb rzip)"
+
+msgid "MBR disk image"
+msgstr "imatge disc MBR"
+
+msgid "Raw CD image"
+msgstr "Imatge CD brut"
+
+msgid "Compressed CD image"
+msgstr "imatge CD compressat"
+
+msgid "GD-ROM image cuesheet"
+msgstr "indèx de pistas de GD-ROM"
+
+msgid "Padus DiscJuggler CD image"
+msgstr "imatge CD Padus DiscJuggler"
+
+msgid "Nero Burning ROM disc image"
+msgstr "imatge disc Nero Burning ROM"
+
+msgid "Program crash data"
+msgstr "donadas de plantatge de programa"
+
+msgid "Perf data"
+msgstr "donadas de performança"
+
+msgid "ESRI Shapefile geometry"
+msgstr ""
+
+msgid "ESRI Shapefile index"
+msgstr ""
+
+msgid "MAME compressed hard disk image"
+msgstr "imatge disc dur compressat MAME"
+
+msgid "Nintendo 3DS ROM"
+msgstr "ROM Nintendo 3DS"
+
+msgid "Nintendo 3DS Executable"
+msgstr "executable Nintendo 3DS"
+
+msgid "Nintendo Switch encrypted ROM"
+msgstr "ROM chifrada Nintendo Switch"
+
+msgid "Commodore tape image"
+msgstr "imatge casseta per Commodore"
+
+msgid "Commodore 1541 floppy disk image"
+msgstr "imatge disqueta per Commodore 1541"
+
+msgid "Commodore 1571 floppy disk image"
+msgstr "imatge disqueta per Commodore 1571"
+
+msgid "Commodore C64 headered disk image"
+msgstr "imatge disc amb entèsta per Commodore C64"
+
+msgid "Commodore 1581 floppy disk image"
+msgstr "imatge disqueta per Commodore 1581"
+
+msgid "Commodore 8050 floppy disk image"
+msgstr "imatge disqueta per Commodore 8050"
+
+msgid "Commodore 8250 floppy disk image"
+msgstr "imatge disqueta per Commodore 8250"
+
+msgid "Commodore D9090/D9060 hard disk image"
+msgstr "imatge disc dur per Commodore D9090/D9060"
+
+msgid "Commodore cartridge"
+msgstr "cartocha per Commodore"
+
+msgid "ZX Spectrum Z80 snapshot"
+msgstr "instantanèu ZX Spectrum Z80"
+
+msgid "ZX Spectrum SNA snapshot"
+msgstr "instantanèu ZX Spectrum SNA"
+
+msgid "ZX Spectrum SZX snapshot"
+msgstr "instantanèu ZX Spectrum SZX"
+
+msgid "ZX Spectrum SLT multiload snapshot"
+msgstr "instantanèu multicarga ZX Spectrum SLT"
+
+msgid "ZX Spectrum RZX replay snapshot"
+msgstr "instantanèu de relectura ZX Spectrum RZX"
+
+msgid "ZX Spectrum TZX tape image"
+msgstr "imatge casseta ZX Spectrum TZX"
+
+msgid "ZX Spectrum TAP tape image"
+msgstr "imatge casseta ZX Spectrum TAP"
+
+msgid "ZX Spectrum PZX tape archival image"
+msgstr "imatge d’archiu de casseta ZX Spectrum PZX"
+
+msgid "Sinclair Microdrive tape cartridge image"
+msgstr "imatge de cartocha de benda Sinclair Microdrive"
+
+msgid "Amstrad CPC/ZX Spectrum DSK floppy disk image"
+msgstr "imatge de disqueta DSK per Amstrad CPC/ZX Spectrum"
+
+msgid "ZX Spectrum/SAM Coupé MGT floppy disk image"
+msgstr "imatge de disqueta MGT per ZX Spectrum/SAM Coupé"
+
+msgid "Didaktik D40/D80 floppy disk image"
+msgstr "imatge de disqueta Didaktik D40/D80"
+
+msgid "ZX Spectrum HDF hard disk image"
+msgstr "imatge disc dur ZX Spectrum HDF"
+
+msgid "CHIP-8 program"
+msgstr "programa CHIP-8"
+
+msgid "CHIP-8 Octo source"
+msgstr "font Octo de CHIP-8"
+
+msgid "LowRes NX program"
+msgstr "programa LowRes NX"
+
+msgid "TIC-80 cartridge"
+msgstr "cartocha TIC-80"
+
+msgid "PICO-8 editable code"
+msgstr "còdi modificable PICO-8"
+
+msgid "PICO-8 binary code"
+msgstr "còdi binari PICO-8"
+
+msgid "Inary package"
+msgstr "paquet Inary"
+
+msgid "Inary RFP package"
+msgstr ""
+
+msgid "JavaFX interface document"
+msgstr ""
+
+msgid "Kaitai Struct definition file"
+msgstr "fichièr de definicion Kaitai Struct"
+
+msgid "Desktop entry"
+msgstr "entrada pel burèu"
+
+msgid "XDXF dictionary"
+msgstr "diccionari XDXF"
+
+msgid "Executable"
+msgstr "executable"
+
+msgid "Linux kernel"
+msgstr "nucli Linux"
+
+msgid "Linux swap file"
+msgstr "fichièr d’escambi Linux"
+
+msgid "TDPFR font"
+msgstr "polissa TDPFR"
+
+#. Translate "Genesis" to "Mega Drive" if the console was known as
+#. such in your locale. Should be "Mega Drive" in all but en_US,
+#. Mexico and Canada:
+#. https://en.wikipedia.org/wiki/Sega_Genesis#History
+msgid "Genesis ROM (SMD dump)"
+msgstr "ROM Mega Drive (extraccion SMD)"
+
+msgid "Translated messages (machine-readable)"
+msgstr "messatges traduches (legibles per maquina)"
+
+msgid "GnuPG private key"
+msgstr "clau privada GnuPG"
+
+msgid "Gradle script"
+msgstr "escript Gradle"
+
+msgid "Kotlin Gradle script"
+msgstr "escript Kotlin Gradle"
+
+msgid "Encoded JScript program"
+msgstr "programa encodat en JScript"
+
+msgid "TypeScript program"
+msgstr "programa TypeScript"
+
+msgid "JavaScript with embedded XML"
+msgstr "JavaScript amb XML integrat"
+
+msgid "TypeScript with embedded XML"
+msgstr "TypeScript amb XML integrat"
+
+msgid "JSON5 document"
+msgstr "document JSON5"
+
+msgid "HTTP archive"
+msgstr "archiu HTTP"
+
+msgid "JSON schema"
+msgstr "esquèma JSON"
+
+msgid "Karbon14 1.2+ drawing"
+msgstr ""
+
+msgid "KChart 1.2+ chart"
+msgstr ""
+
+msgid "KFormula 1.2+ formula"
+msgstr ""
+
+msgid "Kivio 1.2+ flowchart"
+msgstr ""
+
+msgid "Kontour 1.2+ drawing"
+msgstr ""
+
+msgid "KPresenter 1.2+ presentation"
+msgstr ""
+
+msgid "KSpread 1.2+ spreadsheet"
+msgstr ""
+
+msgid "Kugar data file"
+msgstr "fichièr de donadas Kugar"
+
+msgid "Kugar report template"
+msgstr "modèl de rapòrt Kugar"
+
+msgid "KWord 1.2+ document"
+msgstr ""
+
+msgid "Message catalog"
+msgstr "catalòg de messatges"
+
+msgid "Windows or DOS program"
+msgstr "programa Windows o DOS"
+
+msgid "DOS executable"
+msgstr "executable DOS"
+
+msgid "32-bit DOS executable"
+msgstr "executable DOS 32-bits"
+
+msgid "16-bit Windows program"
+msgstr "programa Windows 16-bits"
+
+msgid "Windows program"
+msgstr "programa Windows"
+
+msgid "EFI program"
+msgstr "programa EFI"
+
+msgid "Linux kernel with EFI stub"
+msgstr "nucli Linux amb EFI stub"
+
+msgid "Windows program database"
+msgstr "basa de donadas de programa Windows"
+
+msgid "Windows object code"
+msgstr "còdi objècte Windows"
+
+msgid "DOS/Windows batch file"
+msgstr "fichièr batch DOS/Windows"
+
+msgid "PowerShell script"
+msgstr "escript PowerShell"
+
+msgid "Windows scriptlet"
+msgstr "escriptet Windows"
+
+msgid "Windows shortcut"
+msgstr "acorchi Windows"
+
+msgid "Microsoft Write document"
+msgstr "document Microsoft Write"
+
+msgid "Object code"
+msgstr "còdi d’objècte"
+
+msgid "CMML document"
+msgstr "document CMML"
+
+msgid "Microsoft Windows Thumbnail Cache"
+msgstr "cache vinheta de Microsoft Windows"
+
+msgid "QuarkXPress document"
+msgstr "document QuarkXPress"
+
+msgid "Windows Installer patch"
+msgstr "correctiu Windows Installer"
+
+msgid "Windows Update package"
+msgstr "paquet Windows Update"
+
+msgid "Windows app store package"
+msgstr "paquet de botiga d’aplicacion Windows"
+
+msgid "Windows app store bundle"
+msgstr "paquet de la botiga d'aplicacions Windows"
+
+msgid "Windows app store installer"
+msgstr "installador de botiga d’aplicacion Windows"
+
+msgid "Raku source code"
+msgstr "còdi font Raku"
+
+msgid "Windows security catalog"
+msgstr "catalòg de seguretat de Windows"
+
+msgid "Profiler results"
+msgstr "resultats de perfilador"
+
+msgid "Rejected patch"
+msgstr "correctiu regetat"
+
+msgid "Crystal source code"
+msgstr "còdi font Crystal"
+
+msgid "Julia source code"
+msgstr "còdi font Julia"
+
+msgid "Gleam source code"
+msgstr "còdi font Gleam"
+
+msgid "Shell archive"
+msgstr "archiu Shell"
+
+msgid "Libtool shared library"
+msgstr "bibliotèca partejada Libtool"
+
+msgid "Shared library"
+msgstr "bibliotèca partejada"
+
+msgid "Shell script"
+msgstr "escript Shell"
+
+msgid "Fish shell script"
+msgstr "escript Fish shell"
+
+msgid "Nushell script"
+msgstr "escript Nushell"
+
+msgid "StuffIt X archive"
+msgstr "archiu StuffIt X"
+
+msgid "MPL2 subtitles"
+msgstr "sostítols MPL2"
+
+msgid "MPlayer subtitles"
+msgstr "sostítols MPlayer"
+
+msgid "Song lyrics"
+msgstr "paraulas de cançon"
+
+msgid "OpenSSH public key"
+msgstr "clau publica OpenSSH"
+
+msgid "OpenSSH private key"
+msgstr "clau privada OpenSSH"
+
+msgid "Mobile XMF audio"
+msgstr "àudio Mobile XMF"
+
+msgid "Generic font file"
+msgstr "fichièr de polissas generic"
+
+msgid "Packed font file"
+msgstr "fichièr de polissas empaquetadas"
+
+msgid "Theme"
+msgstr "Tèma"
+
+msgid "Backup file"
+msgstr "fichièr de salvagarda"
+
+msgid "Manual page"
+msgstr "pagina de manual"
+
+msgid "Manual page (compressed)"
+msgstr "pagina de manual (compressada)"
+
+msgid "Zpaq Archive"
+msgstr "archiu Zpaq"
+
+msgid "Tar archive (POSIX-compliant)"
+msgstr "archiu Tar (compatible POSIX)"
+
+msgid "X.509 CA certificate"
+msgstr "certificat d’autoritat de certificacion X.509"
+
+msgid "Empty document"
+msgstr "document void"
+
+msgid "DTS-HD audio"
+msgstr "àudio DTS-HD"
+
+msgid "Audible Enhanced audio"
+msgstr "àudio melhorat Audible"
+
+msgid "DSDIFF audio"
+msgstr "àudio DSDIFF"
+
+msgid "DSF audio"
+msgstr "àudio DSF"
+
+msgid "TAK audio"
+msgstr "àudio TAK"
+
+msgid "Compressed Tracker audio"
+msgstr "àudio Tracker compressat"
+
+msgid "OctaMED audio"
+msgstr "àudio OctaMED"
+
+msgid "Composer 669 audio"
+msgstr "àudio Composer 669"
+
+msgid "MultiTracker audio"
+msgstr "àudio MultiTracker"
+
+msgid "UltraTracker audio"
+msgstr "àudio UltraTracker"
+
+msgid "Dynamic Studio module audio"
+msgstr "àudio de modul Dynamic Studio"
+
+msgid "Media playlist"
+msgstr "lista de lectura multimèdia"
+
+msgid "Microsoft WAX playlist"
+msgstr "lista de lectura Microsoft WAX"
+
+msgid "Microsoft WVX playlist"
+msgstr "lista de lectura Microsoft WVX"
+
+msgid "Radiance HDR image"
+msgstr "imatge Radiance HDR"
+
+msgid "SoundFont 1 audio"
+msgstr "àudio SoundFont 1"
+
+msgid "SoundFont 2 audio"
+msgstr "àudio SoundFont 2"
+
+msgid "SoundFont 3 audio"
+msgstr "àudio SoundFont 3"
+
+msgid "FastTracker II instrument"
+msgstr "instrument FastTracker II"
+
+msgid "JPEG 2000 image encapsulated in HEIF"
+msgstr "imatge JPEG 2000 encapsulat dins HEIF"
+
+msgid "AVC-encoded image encapsulated in HEIF"
+msgstr "imatge codat en AVC encapsulat dins HEIF"
+
+msgid "JPEG XL image"
+msgstr "imatge JPEG XL"
+
+msgid "DirectDraw Surface"
+msgstr "susfàcia DirectDraw"
+
+msgid "Digital raw image"
+msgstr "imatge numeric brut"
+
+msgid "Canon CR3 raw image"
+msgstr "imatge brut Canon CR3"
+
+msgid "Nikon NRW raw image"
+msgstr "imatge brut Nikon NRW"
+
+msgid "Samsung SRW raw image"
+msgstr "imatge brut SRW Samsung"
+
+msgid "Phaseone IIQ raw image"
+msgstr "imatge brut Phaseone IIQ"
+
+msgid "Mamiya MEF raw image"
+msgstr "imatge brut Mamiya MEF"
+
+msgid "Hasselblad 3FR raw image"
+msgstr "imatge brut Hasselblad 3FR"
+
+msgid "Hasselblad FFF raw image"
+msgstr "imatge brut Hasselblad FFF"
+
+msgid "Epson ERF raw image"
+msgstr "imatge brut Epson ERF"
+
+msgid "Leaf MOS raw image"
+msgstr "imatge brut Leaf MOS"
+
+msgid "Sinar STI raw image"
+msgstr "imatge brut Sinar STI"
+
+msgid "Minolta MDC raw image"
+msgstr "imatge brut Minolta MDC"
+
+msgid "BroadBand eBook"
+msgstr "libre electronic BroadBand"
+
+msgid "Animated PNG image"
+msgstr "imatge animat PNG"
+
+msgid "PWG raster image"
+msgstr ""
+
+msgid "Compressed SVG image"
+msgstr "imatge SVG compressat"
+
+msgid "NITF image"
+msgstr "imatge NITF"
+
+msgid "JPEG XR image"
+msgstr "imatge JPEG XR"
+
+msgid "EPS image (bzip2-compressed)"
+msgstr "imatge EPS (compressat amb bzip2)"
+
+msgid "Compressed GIMP image"
+msgstr "imatge GIMP compressat"
+
+msgid "FlashPix image"
+msgstr "imatge FlashPix"
+
+msgid "PAM image"
+msgstr "imatge PAM"
+
+#. Translators: the "xv" image viewer typically has its name written
+#. in lowercase. We only break from that when expanding it as an acronym,
+#. although it doesn't really "stand for" anything else. The program's FAQ
+#. states: "xv stands for xv".
+msgid "xv thumbnail"
+msgstr "vinheta xv"
+
+msgid "KiSS cel"
+msgstr "cellula KiSS"
+
+msgid "Block device"
+msgstr "periferic de blòts"
+
+msgid "Character device"
+msgstr "periferic de caractèrs"
+
+msgid "Folder"
+msgstr "dossièr"
+
+msgid "Pipe"
+msgstr "tub"
+
+msgid "Mount point"
+msgstr "ponch de montatge"
+
+msgid "Socket"
+msgstr "connector ret"
+
+msgid "Symbolic link"
+msgstr "ligam simbolic"
+
+msgid "Mail delivery report"
+msgstr "rapòrt de liurason de corrièrs electronics"
+
+msgid "Mail disposition report"
+msgstr "rapòrt de disposicion de corrièrs electronics"
+
+msgid "Reference to remote file"
+msgstr "referéncia a un fichièr distant"
+
+msgid "Partial email message"
+msgstr "messatge parcial de corrièr electronic"
+
+msgid "Email message"
+msgstr "Messatge de corrièr electronic"
+
+msgid "E57 3D imaging data"
+msgstr ""
+
+msgid "glTF model"
+msgstr "modèl glTF"
+
+msgid "OBJ 3D model"
+msgstr "modèl OBJ 3D"
+
+msgid "OBJ 3D model material library"
+msgstr "bibliotèca de materials de modèl 3D OBJ"
+
+msgid "Message in several formats"
+msgstr "messatge en formats divèrses"
+
+msgid "Message digest"
+msgstr "condensat de messatge"
+
+msgid "Encrypted message"
+msgstr "messatge chifrat"
+
+msgid "Compound documents"
+msgstr "documents compausats"
+
+msgid "Compound document"
+msgstr "document compausat"
+
+msgid "Mail system report"
+msgstr "rapòrt sistèma de corrièrs electronics"
+
+msgid "Signed message"
+msgstr "messatge signat"
+
+msgid "Stream of data (server push)"
+msgstr "flux de donadas (emés pel servidor)"
+
+msgid "SPDX document"
+msgstr "document SPDX"
+
+msgid "Electronic business card"
+msgstr "carta de visita electronica"
+
+msgid "Notation3 document"
+msgstr "document Notation3"
+
+msgid "Enriched text document"
+msgstr "document tèxte enriquit"
+
+msgid "Plain text document"
+msgstr "document tèxte brut"
+
+msgid "Email headers"
+msgstr "entèstas de corrièr electronic"
+
+msgid "Rich text document"
+msgstr "document Rich Text"
+
+msgid "Spreadsheet interchange document"
+msgstr "document d'escambi de fuèlhs de calcul"
+
+msgid "Author list"
+msgstr "lista d'autors"
+
+msgid "Blueprint source code"
+msgstr "còdi font Blueprint"
+
+msgid "Common Lisp source code"
+msgstr "còdi font Common Lisp"
+
+msgid "License terms"
+msgstr "tèrmes de licéncia"
+
+msgid "Author credits"
+msgstr "crèdits autor"
+
+msgid "Docker container build file"
+msgstr "fichièr de construccion de contenedor Docker"
+
+msgid "Assembly code"
+msgstr "Còdi assemblador"
+
+msgid "TableGen source code"
+msgstr ""
+
+msgid "EditorConfig coding style"
+msgstr ""
+
+msgid "Elixir source code"
+msgstr "còdi font Elixir"
+
+msgid "Translation file"
+msgstr "fichièr de traduccion"
+
+msgid "Translation template"
+msgstr "modèl de traduccion"
+
+msgid "Windows HTML desktop application"
+msgstr "aplicacion HTML de burèu Windows"
+
+msgid "HTML component"
+msgstr "compausant HTML"
+
+msgid "Web application manifest"
+msgstr "manifèste d’aplicacion Web"
+
+msgid "Installation instructions"
+msgstr "instructions d'installacion"
+
+msgid "Application log"
+msgstr "jornal d'aplicacion"
+
+msgid "Visual Studio Project"
+msgstr "projècte Visual Studio"
+
+msgid "Visual Studio Workspace"
+msgstr "espaci de trabalh Visual Studio"
+
+msgid "Nix source code"
+msgstr "còdi font Nix"
+
+msgid "Objective-C++ source code"
+msgstr "còdi font Objective-C++"
+
+msgid "OpenCL C source code"
+msgstr "còdi font C OpenCL"
+
+msgid "C++ for OpenCL source code"
+msgstr "C++ pel còdi font OpenCL"
+
+msgid "Differences between files"
+msgstr "diferéncias entre fichièrs"
+
+msgid "Dart source code"
+msgstr "còdi font Dart"
+
+msgid "Nim source code"
+msgstr "còdi font Nim"
+
+msgid "Nimscript source code"
+msgstr "còdi font Nimscript"
+
+msgid "Go module file"
+msgstr "fichièr modul Go"
+
+msgid "Swift source code"
+msgstr "còdi font Swift"
+
+msgid "Zig source code"
+msgstr "còdi font Zig"
+
+msgid "R script"
+msgstr ""
+
+msgid "Hare source code"
+msgstr "còdi font Hare"
+
+msgid "Python 2 script"
+msgstr "escripte Python 2"
+
+msgid "Cython source code"
+msgstr "còdi font Cython"
+
+msgid "SageMath script"
+msgstr "script SageMath"
+
+msgid "Git bundle"
+msgstr "paquet Git"
+
+msgid "Todo.txt file"
+msgstr "fichièr Todo.txt"
+
+msgid "Typst document"
+msgstr "document Typst"
+
+msgid "Resource location"
+msgstr "emplaçament de ressorsa"
+
+msgid "BASIC program"
+msgstr "programa BASIC"
+
+msgid "Visual Basic .NET source code"
+msgstr "còdi font Visual Basic .NET"
+
+msgid "VBScript program"
+msgstr "programa VBScript"
+
+msgid "Encoded VBScript program"
+msgstr "programa encodat en VBScript"
+
+msgid "Systemd unit file"
+msgstr "fichièr d’unitat Systemd"
+
+msgid "Video playlist"
+msgstr "lista de lectura vidèo"
+
+msgid "ASTC texture"
+msgstr "textura ASTC"
+
+msgid "Aseprite image"
+msgstr "imatge Aseprite"
+
+msgid "Hancom HWP document"
+msgstr "document Hancom HWP"
+
+msgid "Hancom HWP document template"
+msgstr "modèl de document Hancom HWP"
+
+msgid "Hancom HWPX document"
+msgstr "document Hancom HWPX"
+
+msgid "SOSI geographic data"
+msgstr ""
+
+msgid "GDAL virtual raster"
+msgstr ""
+
+msgid "OGR virtual vector dataset"
+msgstr ""
+
+msgid "MapInfo table definition"
+msgstr ""
+
+msgid "MapInfo interchange data"
+msgstr ""
+
+msgid "MapInfo geometry data"
+msgstr ""
+
+msgid "PMTiles tileset"
+msgstr ""
+
+msgid "FlatGeobuf geographic data"
+msgstr ""
+
+msgid "Mapbox vector tile"
+msgstr ""
+
+msgid "Microsoft Office 2007 theme"
+msgstr "tèma Microsoft Office 2007"
+
+msgid "Binary differences between files"
+msgstr "diferéncias binàrias entre fichièrs"
+
+#. http://en.wikipedia.org/wiki/Design_rule_for_Camera_File_system
+msgid "Digital photos"
+msgstr "fòtos numericas"
+
+#. http://en.wikipedia.org/wiki/DVD-Video
+msgid "Video DVD"
+msgstr "DVD vidèo"
+
+#. http://en.wikipedia.org/wiki/Red_Book_(audio_CD_standard)
+msgid "Audio CD"
+msgstr "CD àudio"
+
+#. http://en.wikipedia.org/wiki/Compact_Disc
+msgid "Blank CD disc"
+msgstr "CD verge"
+
+#. http://en.wikipedia.org/wiki/DVD
+msgid "Blank DVD disc"
+msgstr "DVD verge"
+
+#. http://en.wikipedia.org/wiki/Blu-ray_Disc
+msgid "Blank Blu-ray disc"
+msgstr "Blu-ray verge"
+
+#. http://en.wikipedia.org/wiki/HD_DVD
+msgid "Blank HD DVD disc"
+msgstr "HD DVD verge"
+
+#. http://en.wikipedia.org/wiki/DVD-Audio
+msgid "Audio DVD"
+msgstr "DVD àudio"
+
+#. see fd.o hal spec
+msgid "E-book reader"
+msgstr "lector de libres electronics"
+
+#. see fd.o hal spec
+msgid "Portable audio player"
+msgstr "lector àudio portable"
+
+#. http://standards.freedesktop.org/autostart-spec/autostart-spec-latest.html
+#. http://bugzilla.gnome.org/show_bug.cgi?id=509823#c3
+msgid "Software"
+msgstr "logicial"
+
+msgid "Apple Numbers spreadsheet"
+msgstr "fuèlh de calcul Apple Numbers"
+
+msgid "Apple Pages document"
+msgstr "document Apple Pages"
+
+msgid "Apple Wallet pass"
+msgstr "passa Apple Wallet"
+
+msgid "Apple Wallet passes bundle"
+msgstr "paquet de bilhets Apple Wallet"
+
+msgid "3MF document"
+msgstr "document 3MF"
+
+msgid "STEP 3D model"
+msgstr "modèl STEP 3D"
+
+msgid "Compressed STEP model"
+msgstr ""
+
+msgid "BREP 3D model"
+msgstr "modèl BREP 3D"
+
+msgid "AMF 3D model"
+msgstr "modèl 3D AMF"
+
+msgid "G-code Extended file"
+msgstr "fichièr espandit G-code"
+
+msgid "OVF virtual appliance"
+msgstr ""
+
+msgid "QEMU QED disk image"
+msgstr "imatge disc QEMU QED"
+
+msgid "QEMU QCOW disk image"
+msgstr "imatge disc QEMU QCOW"
+
+msgid "VHD disk image"
+msgstr "imatge disc VHD"
+
+msgid "VHDX disk image"
+msgstr "imatge disc VHDX"
+
+msgid "VMDK disk image"
+msgstr "imatge disc VMDK"
+
+msgid "VDI disk image"
+msgstr "imatge disc VDI"
+
+msgid "AppleWorks document"
+msgstr "document AppleWorks"
+
+msgid "BPS patch"
+msgstr "correctiu BPS"
+
+msgid "IPS patch"
+msgstr "correctiu IPS"
+
+msgid "Pyspread spreadsheet"
+msgstr "fuèlh de calcul Pyspread"
+
+msgid "Pyspread spreadsheet (bzip2-compressed)"
+msgstr "fuèlh de calcul Pyspread (compressat amb bzip2)"
+
+msgid "Kotlin source code"
+msgstr "còdi font Kotlin"
+
+msgid "Devicetree source code"
+msgstr "còdi font Devicetree"
+
+msgid "Flattened Devicetree"
+msgstr "arbre de periferics aplatit"
+
+msgid "AVIF image"
+msgstr "imatge AVIF"
+
+msgid "Quite OK Image Format"
+msgstr "format d’imatge Quite OK"
+
+msgid "Bink Video"
+msgstr "vidèo Bink"
+
+msgid "Smacker Video"
+msgstr "vidèo Smacker"
+
+msgid "Org-mode file"
+msgstr "fichièr Org-mode"
+
+msgid "OpenZIM file"
+msgstr "fichièr OpenZIM"
+
+msgid "SPARQL query"
+msgstr "requèsta SPARQL"
+
+msgid "SPARQL query results"
+msgstr "resultat de requèsta SPARQL"
+
+msgid "WASM binary module"
+msgstr "modul binari WASM"
+
+msgid "OpenVPN profile"
+msgstr "perfil OpenVPN"
+
+msgid "Modrinth Modpack"
+msgstr "compilation de mods Modrinth"
+
+msgid "QBrew beer recipes"
+msgstr "recèpta de bièrra QBrew"
+
+msgid "CBOR Data"
+msgstr "donadas CBOR"
+
+msgid "CBOR sequence"
+msgstr ""
+
+msgid "ERIS Link"
+msgstr "ligam ERIS"
+
+msgid "Gerber file"
+msgstr "fichièr Gerber"
+
+msgid "Gerber job file"
+msgstr "fichièr de prètzfach Gerber"
+
+msgid "Excellon drill file"
+msgstr "fichièr de perforacion Excellon"
+
+msgid "Tiled map files"
+msgstr "fichièrs de mapa teulada"
+
+msgid "Tiled tileset files"
+msgstr "fichièrs de jòc de teules Tiled"
+
+msgid "Scitex CT"
+msgstr "Scitex CT"
+
+msgid "Pixar raster"
+msgstr "matritz Pixar raster"
+
+msgid "Portable FloatMap"
+msgstr "Portable FloatMap"
+
+msgid "PlayStation graphics"
+msgstr "grafics PlayStation"
+
+msgid "Farbfeld"
+msgstr "imatge Farbfeld"
+
+msgid "NSIS Script"
+msgstr "escript NSIS"
+
+msgid "AppStream software component"
+msgstr "compausant logicial AppStream"
+
+msgid "AppStream releases information"
+msgstr "informacion de publicacion AppStream"
+
+msgid "Portable HalfMap"
+msgstr "Portable HalfMap"
+
+msgid "Proxy Auto-Configuration file"
+msgstr "fichièr de configuracion auto de servidor mandatari"
+
+msgid "SF3 Archive"
+msgstr "archiu SF3"
+
+msgid "SF3 Audio"
+msgstr "àudio SF3"
+
+msgid "SF3 Image"
+msgstr "imatge SF3"
+
+msgid "SF3 Log File"
+msgstr "fichièr de jornal SF3"
+
+msgid "SF3 3D Model"
+msgstr "modèl 3D SF3"
+
+msgid "SF3 Physics Model"
+msgstr "modèl fisic SF3"
+
+msgid "SF3 Table"
+msgstr "tablèu SF3"
+
+msgid "SF3 Rich Text"
+msgstr "tèxte ric SF3"
+
+msgid "SF3 Vector Graphic"
+msgstr "vector grafic SF3"
+
+msgid "Slint Language"
+msgstr "lengatge Slint"
+
+msgid "PlantUML Diagram"
+msgstr "diagrama PlantUML"
+
+msgid "Mermaid diagram"
+msgstr ""
+
+msgid "Password Safe V3 database"
+msgstr "basa de donadas Password Safe V3"
+
+msgid "Password Safe V4 database"
+msgstr "basa de donadas Password Safe V4"
+
+msgid "KeePass v1.x KDB database"
+msgstr "basa de donadas KeePass v1.x KDB"
+
+msgid "KeePass v2.x KDBX database"
+msgstr "basa de donadas KeePass v2.x KDB"
